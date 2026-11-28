@@ -243102,6 +243102,19 @@
 {
 "season": 2026,
 "espn_team_id": "3",
+"espn_athlete_id": "4911952",
+"espn_full_name": "Keyshaun Elliott",
+"espn_jersey": "49",
+"cbs_team_id": "409",
+"cbs_player_id": "28901797",
+"cbs_player_name": "Keyshaun Elliott",
+"cbs_jersey": "49",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "3",
 "espn_athlete_id": "4608686",
 "espn_full_name": "Kyle Monangai",
 "espn_jersey": "25",
@@ -255680,6 +255693,19 @@
 "cbs_player_id": "29389291",
 "cbs_player_name": "Markel Bell",
 "cbs_jersey": "72",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "21",
+"espn_athlete_id": "4691903",
+"espn_full_name": "Mason Reiger",
+"espn_jersey": "43",
+"cbs_team_id": "425",
+"cbs_player_id": "3169597",
+"cbs_player_name": "Mason Reiger",
+"cbs_jersey": "43",
 "match_method": "exact_name",
 "match_confidence": 1.0
 },

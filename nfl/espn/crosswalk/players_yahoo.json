@@ -318177,6 +318177,19 @@
 {
 "season": 2026,
 "espn_team_id": "3",
+"espn_athlete_id": "4911952",
+"espn_full_name": "Keyshaun Elliott",
+"espn_jersey": "49",
+"yahoo_team_id": "nfl.t.3",
+"yahoo_player_id": "nfl.p.42792",
+"yahoo_player_name": "Keyshaun Elliott",
+"yahoo_jersey": "49",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "3",
 "espn_athlete_id": "4608686",
 "espn_full_name": "Kyle Monangai",
 "espn_jersey": "25",
@@ -330742,6 +330755,19 @@
 "yahoo_player_id": "nfl.p.42690",
 "yahoo_player_name": "Markel Bell",
 "yahoo_jersey": "72",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "21",
+"espn_athlete_id": "4691903",
+"espn_full_name": "Mason Reiger",
+"espn_jersey": "43",
+"yahoo_team_id": "nfl.t.21",
+"yahoo_player_id": "nfl.p.42889",
+"yahoo_player_name": "Mason Reiger",
+"yahoo_jersey": "43",
 "match_method": "exact_name",
 "match_confidence": 1.0
 },
