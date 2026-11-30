@@ -316682,6 +316682,19 @@
 {
 "season": 2026,
 "espn_team_id": "1",
+"espn_athlete_id": "4685477",
+"espn_full_name": "Jam Miller",
+"espn_jersey": "38",
+"yahoo_team_id": "nfl.t.1",
+"yahoo_player_id": "nfl.p.42867",
+"yahoo_player_name": "Jam Miller",
+"yahoo_jersey": "38",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "1",
 "espn_athlete_id": "5081394",
 "espn_full_name": "James Pearce Jr.",
 "espn_jersey": "27",
@@ -319132,7 +319145,7 @@
 "yahoo_team_id": "nfl.t.5",
 "yahoo_player_id": "nfl.p.42870",
 "yahoo_player_name": "Carsen Ryan",
-"yahoo_jersey": null,
+"yahoo_jersey": "48",
 "match_method": "exact_name",
 "match_confidence": 1.0
 },
@@ -326432,6 +326445,19 @@
 {
 "season": 2026,
 "espn_team_id": "15",
+"espn_athlete_id": "4875079",
+"espn_full_name": "Marcellas Dial Jr.",
+"espn_jersey": "24",
+"yahoo_team_id": "nfl.t.15",
+"yahoo_player_id": "nfl.p.41059",
+"yahoo_player_name": "Marcellas Dial Jr.",
+"yahoo_jersey": "24",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "15",
 "espn_athlete_id": "4880346",
 "espn_full_name": "Michael Taaffe",
 "espn_jersey": "31",
@@ -326783,6 +326809,19 @@
 {
 "season": 2026,
 "espn_team_id": "16",
+"espn_athlete_id": "5091793",
+"espn_full_name": "Charles Demmings",
+"espn_jersey": "20",
+"yahoo_team_id": "nfl.t.16",
+"yahoo_player_id": "nfl.p.42795",
+"yahoo_player_name": "Charles Demmings",
+"yahoo_jersey": "20",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "16",
 "espn_athlete_id": "4431520",
 "espn_full_name": "Chaz Chambliss",
 "espn_jersey": "40D",
@@ -327115,6 +327154,19 @@
 "yahoo_player_id": "nfl.p.32692",
 "yahoo_player_name": "Justin Jefferson",
 "yahoo_jersey": "18",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "16",
+"espn_athlete_id": "4574008",
+"espn_full_name": "Kenny Dyson Jr.",
+"espn_jersey": "54",
+"yahoo_team_id": "nfl.t.16",
+"yahoo_player_id": "nfl.p.41688",
+"yahoo_player_name": "Kenny Dyson Jr.",
+"yahoo_jersey": "54",
 "match_method": "exact_name",
 "match_confidence": 1.0
 },
@@ -328909,6 +328961,19 @@
 "yahoo_player_id": "nfl.p.30181",
 "yahoo_player_name": "Dawuane Smoot",
 "yahoo_jersey": "96",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "19",
+"espn_athlete_id": "2974348",
+"espn_full_name": "Dean Lowry",
+"espn_jersey": "75",
+"yahoo_team_id": "nfl.t.19",
+"yahoo_player_id": "nfl.p.29371",
+"yahoo_player_name": "Dean Lowry",
+"yahoo_jersey": "75",
 "match_method": "exact_name",
 "match_confidence": 1.0
 },
@@ -337326,6 +337391,19 @@
 {
 "season": 2026,
 "espn_team_id": "33",
+"espn_athlete_id": "4877203",
+"espn_full_name": "Gage Larvadain",
+"espn_jersey": "82",
+"yahoo_team_id": "nfl.t.33",
+"yahoo_player_id": "nfl.p.42417",
+"yahoo_player_name": "Gage Larvadain",
+"yahoo_jersey": "82",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "33",
 "espn_athlete_id": "4870847",
 "espn_full_name": "Ja'Kobi Lane",
 "espn_jersey": "6",
@@ -337885,6 +337963,19 @@
 {
 "season": 2026,
 "espn_team_id": "34",
+"espn_athlete_id": "3121595",
+"espn_full_name": "Braden Smith",
+"espn_jersey": "71",
+"yahoo_team_id": "nfl.t.34",
+"yahoo_player_id": "nfl.p.31007",
+"yahoo_player_name": "Braden Smith",
+"yahoo_jersey": "71",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "34",
 "espn_athlete_id": "4362504",
 "espn_full_name": "Brevin Jordan",
 "espn_jersey": "9",
@@ -337944,6 +338035,19 @@
 "yahoo_player_id": "nfl.p.40987",
 "yahoo_player_name": "Cade Stover",
 "yahoo_jersey": "8",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "34",
+"espn_athlete_id": "4051069",
+"espn_full_name": "Caleb Johnson",
+"espn_jersey": "53",
+"yahoo_team_id": "nfl.t.34",
+"yahoo_player_id": "nfl.p.33907",
+"yahoo_player_name": "Caleb Johnson",
+"yahoo_jersey": "47",
 "match_method": "exact_name",
 "match_confidence": 1.0
 },
@@ -338463,7 +338567,7 @@
 "yahoo_team_id": "nfl.t.34",
 "yahoo_player_id": "nfl.p.40571",
 "yahoo_player_name": "Nikko Remigio",
-"yahoo_jersey": null,
+"yahoo_jersey": "88",
 "match_method": "exact_name",
 "match_confidence": 1.0
 },

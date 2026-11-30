@@ -193715,6 +193715,19 @@
 {
 "season": 2026,
 "espn_team_id": "1",
+"espn_athlete_id": "4685477",
+"espn_full_name": "Jam Miller",
+"espn_jersey": "38",
+"fox_team_id": "25",
+"fox_player_id": "329580",
+"fox_player_name": "Jam Miller",
+"fox_jersey": null,
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "1",
 "espn_athlete_id": "5081394",
 "espn_full_name": "James Pearce Jr.",
 "espn_jersey": "27",
@@ -203374,6 +203387,19 @@
 {
 "season": 2026,
 "espn_team_id": "15",
+"espn_athlete_id": "4875079",
+"espn_full_name": "Marcellas Dial Jr.",
+"espn_jersey": "24",
+"fox_team_id": "3",
+"fox_player_id": "327857",
+"fox_player_name": "Marcellas Dial Jr.",
+"fox_jersey": null,
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "15",
 "espn_athlete_id": "4880346",
 "espn_full_name": "Michael Taaffe",
 "espn_jersey": "31",
@@ -203725,6 +203751,19 @@
 {
 "season": 2026,
 "espn_team_id": "16",
+"espn_athlete_id": "5091793",
+"espn_full_name": "Charles Demmings",
+"espn_jersey": "20",
+"fox_team_id": "23",
+"fox_player_id": "329525",
+"fox_player_name": "Charles Demmings",
+"fox_jersey": null,
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "16",
 "espn_athlete_id": "4431520",
 "espn_full_name": "Chaz Chambliss",
 "espn_jersey": "40D",
@@ -204056,6 +204095,19 @@
 "fox_team_id": "23",
 "fox_player_id": "21467",
 "fox_player_name": "Justin Jefferson",
+"fox_jersey": null,
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "16",
+"espn_athlete_id": "4574008",
+"espn_full_name": "Kenny Dyson Jr.",
+"espn_jersey": "54",
+"fox_team_id": "23",
+"fox_player_id": "328488",
+"fox_player_name": "Kenny Dyson Jr.",
 "fox_jersey": null,
 "match_method": "exact_name",
 "match_confidence": 1.0
@@ -205837,6 +205889,19 @@
 "fox_team_id": "16",
 "fox_player_id": "13169",
 "fox_player_name": "Dawuane Smoot",
+"fox_jersey": null,
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "19",
+"espn_athlete_id": "2974348",
+"espn_full_name": "Dean Lowry",
+"espn_jersey": "75",
+"fox_team_id": "16",
+"fox_player_id": "12354",
+"fox_player_name": "Dean Lowry",
 "fox_jersey": null,
 "match_method": "exact_name",
 "match_confidence": 1.0
@@ -214138,6 +214203,19 @@
 {
 "season": 2026,
 "espn_team_id": "33",
+"espn_athlete_id": "4877203",
+"espn_full_name": "Gage Larvadain",
+"espn_jersey": "82",
+"fox_team_id": "33",
+"fox_player_id": "329185",
+"fox_player_name": "Gage Larvadain",
+"fox_jersey": null,
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "33",
 "espn_athlete_id": "4870847",
 "espn_full_name": "Ja'Kobi Lane",
 "espn_jersey": "6",
@@ -214755,6 +214833,19 @@
 "fox_team_id": "34",
 "fox_player_id": "327808",
 "fox_player_name": "Cade Stover",
+"fox_jersey": null,
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "34",
+"espn_athlete_id": "4051069",
+"espn_full_name": "Caleb Johnson",
+"espn_jersey": "53",
+"fox_team_id": "34",
+"fox_player_id": "22394",
+"fox_player_name": "Caleb Johnson",
 "fox_jersey": null,
 "match_method": "exact_name",
 "match_confidence": 1.0
