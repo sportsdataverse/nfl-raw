@@ -213137,6 +213137,19 @@
 {
 "season": 2026,
 "espn_team_id": "29",
+"espn_athlete_id": "11759",
+"espn_full_name": "JJ Jansen",
+"espn_jersey": "44",
+"fox_team_id": "32",
+"fox_player_id": "7461",
+"fox_player_name": "JJ Jansen",
+"fox_jersey": null,
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "29",
 "espn_athlete_id": "4567416",
 "espn_full_name": "Ja'Markis Weston",
 "espn_jersey": "47",

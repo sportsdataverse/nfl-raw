@@ -336299,6 +336299,19 @@
 {
 "season": 2026,
 "espn_team_id": "29",
+"espn_athlete_id": "11759",
+"espn_full_name": "JJ Jansen",
+"espn_jersey": "44",
+"yahoo_team_id": "nfl.t.29",
+"yahoo_player_id": "nfl.p.9585",
+"yahoo_player_name": "JJ Jansen",
+"yahoo_jersey": "44",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "29",
 "espn_athlete_id": "4567416",
 "espn_full_name": "Ja'Markis Weston",
 "espn_jersey": "47",
