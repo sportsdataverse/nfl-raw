@@ -106,7 +106,7 @@
   "version": 7,
   "summary": {
     "gameId": "abdfc3c2-4feb-11f1-abca-2c54536568a9",
-    "offset": 618,
+    "offset": 620,
     "attendance": 70730,
     "clock": "04:30",
     "distance": 10,
@@ -154,7 +154,7 @@
   },
   "driveChart": {
     "gameId": "abdfc3c2-4feb-11f1-abca-2c54536568a9",
-    "offset": 618,
+    "offset": 620,
     "drives": [
       {
         "sequence": 1,
@@ -14248,8 +14248,8 @@
         "nextPlayIsGoalToGo": false,
         "prePlayByPlay": "HOU  2-6  BAL 38",
         "playDeleted": false,
-        "playDescription": "(5:13) (Shotgun) C.Stroud pass incomplete short right to X.Hutchinson.",
-        "playDescriptionWithJerseyNumbers": "(5:13) (Shotgun) 7-C.Stroud pass incomplete short right to 19-X.Hutchinson.",
+        "playDescription": "(5:13) (Shotgun) C.Stroud pass incomplete short right to X.Hutchinson (K.Hamilton).",
+        "playDescriptionWithJerseyNumbers": "(5:13) (Shotgun) 7-C.Stroud pass incomplete short right to 19-X.Hutchinson (14-K.Hamilton).",
         "playEndTime": "2026-11-29T21:16:25.767Z",
         "playIsEndOfQuarter": false,
         "playIsGoalToGo": false,
@@ -14286,7 +14286,17 @@
             "yards": null
           },
           {
-            "playStatId": "10330060-3484-5900-1120-003ef227b578",
+            "playStatId": "10330060-3484-5900-0850-00323d226ddf",
+            "gsisPlayerId": "00-0038038",
+            "gsisPlayerName": "K.Hamilton",
+            "gsisPlayerJerseyNumber": "14",
+            "personId": "32004841-4d24-6970-5c23-1fbf7506b4a0",
+            "statType": 85,
+            "teamId": "10400325-48de-3d6a-be29-8f829437f4c8",
+            "yards": null
+          },
+          {
+            "playStatId": "10330060-3484-5900-1120-0041c370e91d",
             "gsisPlayerId": "00-0039163",
             "gsisPlayerName": "C.Stroud",
             "gsisPlayerJerseyNumber": "07",

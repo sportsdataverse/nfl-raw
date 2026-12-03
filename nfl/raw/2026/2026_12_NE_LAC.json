@@ -100,7 +100,7 @@
   "version": 11,
   "summary": {
     "gameId": "abdfe0ab-4feb-11f1-abca-2c54536568a9",
-    "offset": 538,
+    "offset": 542,
     "attendance": 68021,
     "clock": "00:29",
     "distance": 13,
@@ -148,7 +148,7 @@
   },
   "driveChart": {
     "gameId": "abdfe0ab-4feb-11f1-abca-2c54536568a9",
-    "offset": 538,
+    "offset": 542,
     "drives": [
       {
         "sequence": 1,
@@ -902,8 +902,8 @@
         "nextPlayIsGoalToGo": false,
         "prePlayByPlay": "NE  KO  NE 35",
         "playDeleted": false,
-        "playDescription": "A.Borregales kicks 57 yards from NE 35 to LAC 8. K.Lambert-Smith to LAC 29 for 21 yards (D.Muasau).",
-        "playDescriptionWithJerseyNumbers": "8-A.Borregales kicks 57 yards from NE 35 to LAC 8. 84-K.Lambert-Smith to LAC 29 for 21 yards (54-D.Muasau).",
+        "playDescription": "A.Borregales kicks 57 yards from NE 35 to LAC 8. K.Lambert-Smith to LAC 29 for 21 yards (D.Muasau; E.Hunter).",
+        "playDescriptionWithJerseyNumbers": "8-A.Borregales kicks 57 yards from NE 35 to LAC 8. 84-K.Lambert-Smith to LAC 29 for 21 yards (54-D.Muasau; 49-E.Hunter).",
         "playEndTime": "2026-11-29T21:05:36.090Z",
         "playIsEndOfQuarter": false,
         "playIsGoalToGo": false,
@@ -940,12 +940,22 @@
             "yards": 21
           },
           {
-            "playStatId": "10330060-3550-0400-0790-003bb7883a17",
+            "playStatId": "10330060-3550-0400-0820-003cb2d99d8b",
             "gsisPlayerId": "00-0039829",
             "gsisPlayerName": "D.Muasau",
             "gsisPlayerJerseyNumber": "54",
             "personId": "32004d55-4150-4282-5c7d-35d1ebfc7709",
-            "statType": 79,
+            "statType": 82,
+            "teamId": "10403200-69ab-9ea6-5af5-e240fbc08bea",
+            "yards": null
+          },
+          {
+            "playStatId": "10330060-3550-0400-0820-004b676fd198",
+            "gsisPlayerId": "00-0041455",
+            "gsisPlayerName": "E.Hunter",
+            "gsisPlayerJerseyNumber": "49",
+            "personId": "32004855-4e54-9498-a197-88a8b99717d6",
+            "statType": 82,
             "teamId": "10403200-69ab-9ea6-5af5-e240fbc08bea",
             "yards": null
           }
@@ -2817,8 +2827,8 @@
         "nextPlayIsGoalToGo": false,
         "prePlayByPlay": "LAC  1-10  NE 32",
         "playDeleted": false,
-        "playDescription": "(4:41) (Shotgun) O.Hampton left end to NE 28 for 4 yards (Dr.Jones).",
-        "playDescriptionWithJerseyNumbers": "(4:41) (Shotgun) 8-O.Hampton left end to NE 28 for 4 yards (5-Dr.Jones).",
+        "playDescription": "(4:41) (Shotgun) O.Hampton left end to NE 28 for 4 yards (Dr.Jones; K.Byard).",
+        "playDescriptionWithJerseyNumbers": "(4:41) (Shotgun) 8-O.Hampton left end to NE 28 for 4 yards (5-Dr.Jones; 31-K.Byard).",
         "playEndTime": "2026-11-29T21:30:26.747Z",
         "playIsEndOfQuarter": false,
         "playIsGoalToGo": false,
@@ -2845,12 +2855,22 @@
             "yards": 4
           },
           {
-            "playStatId": "10330060-3550-6730-0790-0021b4ce03b6",
+            "playStatId": "10330060-3550-6730-0820-00236102e125",
             "gsisPlayerId": "00-0035678",
             "gsisPlayerName": "Dr.Jones",
             "gsisPlayerJerseyNumber": "05",
             "personId": "32004a4f-4e26-3738-301d-a05e4abae41c",
-            "statType": 79,
+            "statType": 82,
+            "teamId": "10403200-69ab-9ea6-5af5-e240fbc08bea",
+            "yards": null
+          },
+          {
+            "playStatId": "10330060-3550-6730-0820-003a75949b0d",
+            "gsisPlayerId": "00-0033132",
+            "gsisPlayerName": "K.Byard",
+            "gsisPlayerJerseyNumber": "31",
+            "personId": "32004259-4125-1361-f4be-db294c8d9a0f",
+            "statType": 82,
             "teamId": "10403200-69ab-9ea6-5af5-e240fbc08bea",
             "yards": null
           }
@@ -9585,10 +9605,10 @@
         "playId": 3033,
         "clockTime": "01:11",
         "down": 1,
-        "driveNetYards": 72,
-        "drivePlayCount": 8,
+        "driveNetYards": 74,
+        "drivePlayCount": 9,
         "driveSequence": 20,
-        "driveTimeOfPossession": "5:30",
+        "driveTimeOfPossession": "5:35",
         "nextPlayType": "PLAY_FROM_SCRIMMAGE",
         "nextPlayIsGoalToGo": true,
         "prePlayByPlay": "NE  1-10  LAC 14",
@@ -9638,7 +9658,7 @@
             "personId": "32004445-5630-3010-3a66-9815697c810a",
             "statType": 111,
             "teamId": "10403200-69ab-9ea6-5af5-e240fbc08bea",
-            "yards": 0
+            "yards": 5
           },
           {
             "playStatId": "10330060-3553-0330-0790-004c6e79ece3",
@@ -9708,7 +9728,7 @@
             "personId": "32005354-4570-3131-4f2a-53760868c1d8",
             "statType": 113,
             "teamId": "10403200-69ab-9ea6-5af5-e240fbc08bea",
-            "yards": 3
+            "yards": -2
           },
           {
             "playStatId": "10330060-3553-0330-0930-0116d11bd38c",

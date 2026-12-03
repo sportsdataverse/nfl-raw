@@ -130,7 +130,7 @@
   "version": 8,
   "summary": {
     "gameId": "abdfe629-4feb-11f1-abca-2c54536568a9",
-    "offset": 480,
+    "offset": 482,
     "attendance": 60985,
     "clock": "00:03",
     "distance": 1,
@@ -178,7 +178,7 @@
   },
   "driveChart": {
     "gameId": "abdfe629-4feb-11f1-abca-2c54536568a9",
-    "offset": 480,
+    "offset": 482,
     "drives": [
       {
         "sequence": 1,
@@ -13394,18 +13394,18 @@
       },
       {
         "playId": 4244,
-        "clockTime": "01:54",
+        "clockTime": "01:55",
         "down": 2,
-        "driveNetYards": 59,
-        "drivePlayCount": 11,
+        "driveNetYards": 79,
+        "drivePlayCount": 16,
         "driveSequence": 21,
-        "driveTimeOfPossession": "3:22",
+        "driveTimeOfPossession": "4:36",
         "nextPlayType": "PLAY_FROM_SCRIMMAGE",
         "nextPlayIsGoalToGo": false,
         "prePlayByPlay": "TB  2-10  CAR 49",
         "playDeleted": false,
-        "playDescription": "(1:54) (Shotgun) B.Mayfield pass short right to C.Otton to CAR 44 for 5 yards (T.Dodson).",
-        "playDescriptionWithJerseyNumbers": "(1:54) (Shotgun) 6-B.Mayfield pass short right to 88-C.Otton to CAR 44 for 5 yards (33-T.Dodson).",
+        "playDescription": "(1:55) (Shotgun) B.Mayfield pass short right to C.Otton to CAR 44 for 5 yards (T.Dodson).",
+        "playDescriptionWithJerseyNumbers": "(1:55) (Shotgun) 6-B.Mayfield pass short right to 88-C.Otton to CAR 44 for 5 yards (33-T.Dodson).",
         "playEndTime": "2026-12-01T04:10:02.070Z",
         "playIsEndOfQuarter": false,
         "playIsGoalToGo": false,

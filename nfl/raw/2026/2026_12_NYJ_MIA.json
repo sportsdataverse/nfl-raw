@@ -106,7 +106,7 @@
   "version": 7,
   "summary": {
     "gameId": "abdfd040-4feb-11f1-abca-2c54536568a9",
-    "offset": 556,
+    "offset": 559,
     "attendance": 57877,
     "clock": "00:34",
     "distance": 5,
@@ -154,7 +154,7 @@
   },
   "driveChart": {
     "gameId": "abdfd040-4feb-11f1-abca-2c54536568a9",
-    "offset": 556,
+    "offset": 559,
     "drives": [
       {
         "sequence": 1,
@@ -5893,8 +5893,8 @@
         "nextPlayIsGoalToGo": false,
         "prePlayByPlay": "MIA  1-10  NYJ 17",
         "playDeleted": false,
-        "playDescription": "(2:49) O.Gordon up the middle to NYJ 16 for 1 yard (K.Enagbare; M.Fitzpatrick).",
-        "playDescriptionWithJerseyNumbers": "(2:49) 0-O.Gordon up the middle to NYJ 16 for 1 yard (52-K.Enagbare; 29-M.Fitzpatrick).",
+        "playDescription": "(2:49) O.Gordon up the middle to NYJ 16 for 1 yard (J.Briggs; M.Fitzpatrick).",
+        "playDescriptionWithJerseyNumbers": "(2:49) 0-O.Gordon up the middle to NYJ 16 for 1 yard (91-J.Briggs; 29-M.Fitzpatrick).",
         "playEndTime": "2026-11-29T19:23:16.057Z",
         "playIsEndOfQuarter": false,
         "playIsGoalToGo": false,
@@ -5922,10 +5922,10 @@
           },
           {
             "playStatId": "10330060-3501-8810-0820-002bd803256c",
-            "gsisPlayerId": "00-0037083",
-            "gsisPlayerName": "K.Enagbare",
-            "gsisPlayerJerseyNumber": "52",
-            "personId": "3200454e-4104-0912-811c-67db1204d680",
+            "gsisPlayerId": "00-0039431",
+            "gsisPlayerName": "J.Briggs",
+            "gsisPlayerJerseyNumber": "91",
+            "personId": "32004252-4914-7008-f11f-43dbc9de9f1d",
             "statType": 82,
             "teamId": "10403430-1bc3-42c4-c7d8-39f38aed5f12",
             "yards": null
@@ -10604,7 +10604,7 @@
             "personId": "3200534d-4926-9700-a278-7821d73d1c6a",
             "statType": 112,
             "teamId": "10403430-1bc3-42c4-c7d8-39f38aed5f12",
-            "yards": 0
+            "yards": -6
           }
         ]
       },

@@ -100,7 +100,7 @@
   "version": 7,
   "summary": {
     "gameId": "a8fc1203-4feb-11f1-abca-2c54536568a9",
-    "offset": 660,
+    "offset": 662,
     "attendance": 62897,
     "clock": "01:34",
     "distance": 10,
@@ -148,7 +148,7 @@
   },
   "driveChart": {
     "gameId": "a8fc1203-4feb-11f1-abca-2c54536568a9",
-    "offset": 660,
+    "offset": 662,
     "drives": [
       {
         "sequence": 1,
@@ -972,10 +972,10 @@
         "playId": 40,
         "clockTime": "15:00",
         "down": 0,
-        "driveNetYards": 9,
-        "drivePlayCount": 2,
+        "driveNetYards": 6,
+        "drivePlayCount": 3,
         "driveSequence": 1,
-        "driveTimeOfPossession": "0:38",
+        "driveTimeOfPossession": "2:03",
         "nextPlayType": "PLAY_FROM_SCRIMMAGE",
         "nextPlayIsGoalToGo": false,
         "prePlayByPlay": "NO  KO  NO 35",
@@ -1008,17 +1008,27 @@
             "yards": 60
           },
           {
-            "playStatId": "10330060-1820-0400-0450-00287598e8bb",
-            "gsisPlayerId": "00-0038896",
-            "gsisPlayerName": "J.Saylors",
-            "gsisPlayerJerseyNumber": "25",
-            "personId": "32005341-5967-9943-56d0-4f2d2d5d3eca",
+            "playStatId": "10330060-1820-0400-0530-0021b27efbd9",
+            "gsisPlayerId": "00-0035544",
+            "gsisPlayerName": "T.Kennedy",
+            "gsisPlayerJerseyNumber": "85",
+            "personId": "32004b45-4e61-4625-196e-f7e64d34d984",
+            "statType": 53,
+            "teamId": "10401540-f97c-2d19-6fcd-fac6490a48b7",
+            "yards": null
+          },
+          {
+            "playStatId": "10330060-1820-0400-0450-0039e6d041dd",
+            "gsisPlayerId": "00-0035544",
+            "gsisPlayerName": "T.Kennedy",
+            "gsisPlayerJerseyNumber": "85",
+            "personId": "32004b45-4e61-4625-196e-f7e64d34d984",
             "statType": 45,
             "teamId": "10401540-f97c-2d19-6fcd-fac6490a48b7",
             "yards": 0
           },
           {
-            "playStatId": "10330060-1820-0400-0420-00346b30552e",
+            "playStatId": "10330060-1820-0400-0420-00486987243f",
             "gsisPlayerId": "00-0034161",
             "gsisPlayerName": "D.Carlson",
             "gsisPlayerJerseyNumber": "10",
@@ -1026,6 +1036,16 @@
             "statType": 42,
             "teamId": "10403300-f235-cf9b-6d3a-2f182be48dd1",
             "yards": null
+          },
+          {
+            "playStatId": "10330060-1820-0400-0550-0052a17723b4",
+            "gsisPlayerId": "00-0038896",
+            "gsisPlayerName": "J.Saylors",
+            "gsisPlayerJerseyNumber": "25",
+            "personId": "32005341-5967-9943-56d0-4f2d2d5d3eca",
+            "statType": 55,
+            "teamId": "10401540-f97c-2d19-6fcd-fac6490a48b7",
+            "yards": 0
           }
         ]
       },
