@@ -106,7 +106,7 @@
   "version": 7,
   "summary": {
     "gameId": "ab998f5e-4feb-11f1-abca-2c54536568a9",
-    "offset": 465,
+    "offset": 466,
     "attendance": 59911,
     "clock": "00:35",
     "distance": 12,
@@ -154,7 +154,7 @@
   },
   "driveChart": {
     "gameId": "ab998f5e-4feb-11f1-abca-2c54536568a9",
-    "offset": 465,
+    "offset": 466,
     "drives": [
       {
         "sequence": 1,
