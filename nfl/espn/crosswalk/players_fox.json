@@ -201307,6 +201307,19 @@
 {
 "season": 2026,
 "espn_team_id": "12",
+"espn_athlete_id": "15683",
+"espn_full_name": "Justin Tucker",
+"espn_jersey": "25",
+"fox_team_id": "11",
+"fox_player_id": "8699",
+"fox_player_name": "Justin Tucker",
+"fox_jersey": null,
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "12",
 "espn_athlete_id": "3118892",
 "espn_full_name": "Justin Watson",
 "espn_jersey": "84",
@@ -202678,6 +202691,19 @@
 "fox_team_id": "26",
 "fox_player_id": "7231",
 "fox_player_name": "Matthew Stafford",
+"fox_jersey": null,
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "14",
+"espn_athlete_id": "4833029",
+"espn_full_name": "Max Klare",
+"espn_jersey": "86",
+"fox_team_id": "26",
+"fox_player_id": "329414",
+"fox_player_name": "Max Klare",
 "fox_jersey": null,
 "match_method": "exact_name",
 "match_confidence": 1.0

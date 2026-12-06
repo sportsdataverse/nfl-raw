@@ -324378,6 +324378,19 @@
 {
 "season": 2026,
 "espn_team_id": "12",
+"espn_athlete_id": "15683",
+"espn_full_name": "Justin Tucker",
+"espn_jersey": "25",
+"yahoo_team_id": "nfl.t.12",
+"yahoo_player_id": "nfl.p.26534",
+"yahoo_player_name": "Justin Tucker",
+"yahoo_jersey": "25",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "12",
 "espn_athlete_id": "3118892",
 "espn_full_name": "Justin Watson",
 "espn_jersey": "84",
@@ -325750,6 +325763,19 @@
 "yahoo_player_id": "nfl.p.9265",
 "yahoo_player_name": "Matthew Stafford",
 "yahoo_jersey": "9",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "14",
+"espn_athlete_id": "4833029",
+"espn_full_name": "Max Klare",
+"espn_jersey": "86",
+"yahoo_team_id": "nfl.t.14",
+"yahoo_player_id": "nfl.p.42683",
+"yahoo_player_name": "Max Klare",
+"yahoo_jersey": "86",
 "match_method": "exact_name",
 "match_confidence": 1.0
 },
