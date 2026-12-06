@@ -86504,12 +86504,25 @@
 {
 "season": 2021,
 "espn_team_id": "20",
+"espn_athlete_id": "4240657",
+"espn_full_name": "Michael Carter",
+"espn_jersey": "32",
+"fox_team_id": "5",
+"fox_player_id": "22338",
+"fox_player_name": "Michael Carter II",
+"fox_jersey": null,
+"match_method": "exact_name",
+"match_confidence": 0.5714
+},
+{
+"season": 2021,
+"espn_team_id": "20",
 "espn_athlete_id": "4240456",
 "espn_full_name": "Michael Carter II",
 "espn_jersey": "30",
 "fox_team_id": "5",
-"fox_player_id": "22338",
-"fox_player_name": "Michael Carter II",
+"fox_player_id": "22276",
+"fox_player_name": "Michael Carter",
 "fox_jersey": null,
 "match_method": "exact_name",
 "match_confidence": 0.5333
@@ -111260,11 +111273,11 @@
 "espn_full_name": "Michael Carter",
 "espn_jersey": "32",
 "fox_team_id": "5",
-"fox_player_id": "22276",
-"fox_player_name": "Michael Carter",
+"fox_player_id": "22338",
+"fox_player_name": "Michael Carter II",
 "fox_jersey": null,
 "match_method": "exact_name",
-"match_confidence": 0.5333
+"match_confidence": 0.6
 },
 {
 "season": 2022,
@@ -111273,8 +111286,8 @@
 "espn_full_name": "Michael Carter II",
 "espn_jersey": "30",
 "fox_team_id": "5",
-"fox_player_id": "22338",
-"fox_player_name": "Michael Carter II",
+"fox_player_id": "22276",
+"fox_player_name": "Michael Carter",
 "fox_jersey": null,
 "match_method": "exact_name",
 "match_confidence": 0.5625
@@ -134855,11 +134868,11 @@
 "espn_full_name": "Michael Carter",
 "espn_jersey": "32",
 "fox_team_id": "5",
-"fox_player_id": "22276",
-"fox_player_name": "Michael Carter",
+"fox_player_id": "22338",
+"fox_player_name": "Michael Carter II",
 "fox_jersey": null,
 "match_method": "exact_name",
-"match_confidence": 0.5556
+"match_confidence": 0.7778
 },
 {
 "season": 2023,
@@ -134872,7 +134885,7 @@
 "fox_player_name": "Michael Carter II",
 "fox_jersey": null,
 "match_method": "exact_name",
-"match_confidence": 0.7333
+"match_confidence": 0.5333
 },
 {
 "season": 2023,

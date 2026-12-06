@@ -206091,6 +206091,32 @@
 {
 "season": 2021,
 "espn_team_id": "20",
+"espn_athlete_id": "4240657",
+"espn_full_name": "Michael Carter",
+"espn_jersey": "32",
+"yahoo_team_id": "nfl.t.20",
+"yahoo_player_id": "nfl.p.33495",
+"yahoo_player_name": "Michael Carter",
+"yahoo_jersey": "35",
+"match_method": "exact_name",
+"match_confidence": 0.6429
+},
+{
+"season": 2021,
+"espn_team_id": "20",
+"espn_athlete_id": "4240456",
+"espn_full_name": "Michael Carter II",
+"espn_jersey": "30",
+"yahoo_team_id": "nfl.t.20",
+"yahoo_player_id": "nfl.p.33542",
+"yahoo_player_name": "Michael Carter II",
+"yahoo_jersey": "35",
+"match_method": "exact_name",
+"match_confidence": 0.6429
+},
+{
+"season": 2021,
+"espn_team_id": "20",
 "espn_athlete_id": "3051381",
 "espn_full_name": "Mike White",
 "espn_jersey": "5",
@@ -232511,11 +232537,11 @@
 "espn_full_name": "Michael Carter",
 "espn_jersey": "32",
 "yahoo_team_id": "nfl.t.20",
-"yahoo_player_id": "nfl.p.33495",
-"yahoo_player_name": "Michael Carter",
+"yahoo_player_id": "nfl.p.33542",
+"yahoo_player_name": "Michael Carter II",
 "yahoo_jersey": "35",
 "match_method": "exact_name",
-"match_confidence": 0.5625
+"match_confidence": 0.6875
 },
 {
 "season": 2022,
@@ -232524,11 +232550,11 @@
 "espn_full_name": "Michael Carter II",
 "espn_jersey": "30",
 "yahoo_team_id": "nfl.t.20",
-"yahoo_player_id": "nfl.p.33542",
-"yahoo_player_name": "Michael Carter II",
+"yahoo_player_id": "nfl.p.33495",
+"yahoo_player_name": "Michael Carter",
 "yahoo_jersey": "35",
 "match_method": "exact_name",
-"match_confidence": 0.5882
+"match_confidence": 0.6471
 },
 {
 "season": 2022,
