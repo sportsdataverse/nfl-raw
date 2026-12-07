@@ -316370,6 +316370,19 @@
 {
 "season": 2026,
 "espn_team_id": "1",
+"espn_athlete_id": "14012",
+"espn_full_name": "Andy Dalton",
+"espn_jersey": "13",
+"yahoo_team_id": "nfl.t.1",
+"yahoo_player_id": "nfl.p.24822",
+"yahoo_player_name": "Andy Dalton",
+"yahoo_jersey": "13",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "1",
 "espn_athlete_id": "3043275",
 "espn_full_name": "Austin Hooper",
 "espn_jersey": "81",
@@ -318366,6 +318379,19 @@
 "yahoo_player_id": "nfl.p.40172",
 "yahoo_player_name": "Noah Sewell",
 "yahoo_jersey": "44",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "3",
+"espn_athlete_id": "4379769",
+"espn_full_name": "Qadir Ismail",
+"espn_jersey": "80",
+"yahoo_team_id": "nfl.t.3",
+"yahoo_player_id": "nfl.p.41562",
+"yahoo_player_name": "Qadir Ismail",
+"yahoo_jersey": "80",
 "match_method": "exact_name",
 "match_confidence": 1.0
 },
@@ -322428,6 +322454,19 @@
 {
 "season": 2026,
 "espn_team_id": "9",
+"espn_athlete_id": "4426347",
+"espn_full_name": "Mazi Smith",
+"espn_jersey": "63",
+"yahoo_team_id": "nfl.t.9",
+"yahoo_player_id": "nfl.p.40044",
+"yahoo_player_name": "Mazi Smith",
+"yahoo_jersey": "63",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "9",
 "espn_athlete_id": "4361423",
 "espn_full_name": "Micah Parsons",
 "espn_jersey": "1",
@@ -322981,6 +323020,19 @@
 "yahoo_player_id": "nfl.p.34451",
 "yahoo_player_name": "Julius Chestnut",
 "yahoo_jersey": "36",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "10",
+"espn_athlete_id": "3916566",
+"espn_full_name": "K.J. Osborn",
+"espn_jersey": "85",
+"yahoo_team_id": "nfl.t.10",
+"yahoo_player_id": "nfl.p.32846",
+"yahoo_player_name": "K.J. Osborn",
+"yahoo_jersey": "8",
 "match_method": "exact_name",
 "match_confidence": 1.0
 },
@@ -328486,6 +328538,19 @@
 {
 "season": 2026,
 "espn_team_id": "18",
+"espn_athlete_id": "3917331",
+"espn_full_name": "Erik McCoy",
+"espn_jersey": "78",
+"yahoo_team_id": "nfl.t.18",
+"yahoo_player_id": "nfl.p.31880",
+"yahoo_player_name": "Erik McCoy",
+"yahoo_jersey": "78",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "18",
 "espn_athlete_id": "4429073",
 "espn_full_name": "Fadil Diggs",
 "espn_jersey": "40",
@@ -328883,6 +328948,19 @@
 "yahoo_player_id": "nfl.p.41875",
 "yahoo_player_name": "Vernon Broughton",
 "yahoo_jersey": "91",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "18",
+"espn_athlete_id": "2575788",
+"espn_full_name": "Zach Wood",
+"espn_jersey": "49",
+"yahoo_team_id": "nfl.t.18",
+"yahoo_player_id": "nfl.p.30015",
+"yahoo_player_name": "Zach Wood",
+"yahoo_jersey": "49",
 "match_method": "exact_name",
 "match_confidence": 1.0
 },
@@ -329565,6 +329643,19 @@
 {
 "season": 2026,
 "espn_team_id": "19",
+"espn_athlete_id": "4431562",
+"espn_full_name": "Phil Mafah",
+"espn_jersey": "36",
+"yahoo_team_id": "nfl.t.19",
+"yahoo_player_id": "nfl.p.42018",
+"yahoo_player_name": "Phil Mafah",
+"yahoo_jersey": "36",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "19",
 "espn_athlete_id": "4258237",
 "espn_full_name": "Raheem Layne",
 "espn_jersey": "43",
@@ -329676,6 +329767,19 @@
 "yahoo_player_id": "nfl.p.41048",
 "yahoo_player_name": "Tyrone Tracy Jr.",
 "yahoo_jersey": "29",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "19",
+"espn_athlete_id": "13976",
+"espn_full_name": "Von Miller",
+"espn_jersey": "38",
+"yahoo_team_id": "nfl.t.19",
+"yahoo_player_id": "nfl.p.24789",
+"yahoo_player_name": "Von Miller",
+"yahoo_jersey": "38",
 "match_method": "exact_name",
 "match_confidence": 1.0
 },
@@ -332705,6 +332809,19 @@
 "yahoo_player_id": "nfl.p.32344",
 "yahoo_player_name": "Alec Ingold",
 "yahoo_jersey": "30",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "24",
+"espn_athlete_id": "4878878",
+"espn_full_name": "Amar Johnson",
+"espn_jersey": "35",
+"yahoo_team_id": "nfl.t.24",
+"yahoo_player_id": "nfl.p.42240",
+"yahoo_player_name": "Amar Johnson",
+"yahoo_jersey": "35",
 "match_method": "exact_name",
 "match_confidence": 1.0
 },
@@ -335824,7 +335941,7 @@
 "yahoo_team_id": "nfl.t.28",
 "yahoo_player_id": "nfl.p.40964",
 "yahoo_player_name": "Luke McCaffrey",
-"yahoo_jersey": "11",
+"yahoo_jersey": "15",
 "match_method": "exact_name",
 "match_confidence": 1.0
 },
@@ -335864,6 +335981,19 @@
 "yahoo_player_id": "nfl.p.34052",
 "yahoo_player_name": "Nick Cross",
 "yahoo_jersey": "25",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "28",
+"espn_athlete_id": "4692796",
+"espn_full_name": "Nick DeGennaro",
+"espn_jersey": "88",
+"yahoo_team_id": "nfl.t.28",
+"yahoo_player_id": "nfl.p.43363",
+"yahoo_player_name": "Nick DeGennaro",
+"yahoo_jersey": "88",
 "match_method": "exact_name",
 "match_confidence": 1.0
 },
@@ -336852,6 +336982,19 @@
 "yahoo_player_id": "nfl.p.42703",
 "yahoo_player_name": "Albert Regis",
 "yahoo_jersey": "98",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "30",
+"espn_athlete_id": "4577494",
+"espn_full_name": "Alijah Huzzie",
+"espn_jersey": "21",
+"yahoo_team_id": "nfl.t.30",
+"yahoo_player_id": "nfl.p.42361",
+"yahoo_player_name": "Alijah Huzzie",
+"yahoo_jersey": "21",
 "match_method": "exact_name",
 "match_confidence": 1.0
 },
