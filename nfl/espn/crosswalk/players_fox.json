@@ -197277,6 +197277,19 @@
 {
 "season": 2026,
 "espn_team_id": "6",
+"espn_athlete_id": "4599739",
+"espn_full_name": "Kendre Miller",
+"espn_jersey": "31",
+"fox_team_id": "15",
+"fox_player_id": "326993",
+"fox_player_name": "Kendre Miller",
+"fox_jersey": null,
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "6",
 "espn_athlete_id": "3122752",
 "espn_full_name": "Kenny Clark",
 "espn_jersey": "97",
@@ -197439,6 +197452,19 @@
 "fox_team_id": "15",
 "fox_player_id": "327871",
 "fox_player_name": "Ryan Flournoy",
+"fox_jersey": null,
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "6",
+"espn_athlete_id": "4426875",
+"espn_full_name": "Sam Howell",
+"espn_jersey": "16",
+"fox_team_id": "15",
+"fox_player_id": "22902",
+"fox_player_name": "Sam Howell",
 "fox_jersey": null,
 "match_method": "exact_name",
 "match_confidence": 1.0

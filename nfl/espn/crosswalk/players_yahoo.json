@@ -320283,6 +320283,19 @@
 {
 "season": 2026,
 "espn_team_id": "6",
+"espn_athlete_id": "4599739",
+"espn_full_name": "Kendre Miller",
+"espn_jersey": "31",
+"yahoo_team_id": "nfl.t.6",
+"yahoo_player_id": "nfl.p.40108",
+"yahoo_player_name": "Kendre Miller",
+"yahoo_jersey": "31",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "6",
 "espn_athlete_id": "3122752",
 "espn_full_name": "Kenny Clark",
 "espn_jersey": "97",
@@ -320446,6 +320459,19 @@
 "yahoo_player_id": "nfl.p.41087",
 "yahoo_player_name": "Ryan Flournoy",
 "yahoo_jersey": "19",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "6",
+"espn_athlete_id": "4426875",
+"espn_full_name": "Sam Howell",
+"espn_jersey": "16",
+"yahoo_team_id": "nfl.t.6",
+"yahoo_player_id": "nfl.p.34100",
+"yahoo_player_name": "Sam Howell",
+"yahoo_jersey": "16",
 "match_method": "exact_name",
 "match_confidence": 1.0
 },
@@ -334850,6 +334876,19 @@
 "yahoo_player_id": "nfl.p.41820",
 "yahoo_player_name": "Nick Emmanwori",
 "yahoo_jersey": "3",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "26",
+"espn_athlete_id": "4569547",
+"espn_full_name": "Nick Kallerup",
+"espn_jersey": "89",
+"yahoo_team_id": "nfl.t.26",
+"yahoo_player_id": "nfl.p.42465",
+"yahoo_player_name": "Nick Kallerup",
+"yahoo_jersey": "89",
 "match_method": "exact_name",
 "match_confidence": 1.0
 },
