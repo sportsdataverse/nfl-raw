@@ -126,7 +126,7 @@
   "version": 7,
   "summary": {
     "gameId": "abdfe9fb-4feb-11f1-abca-2c54536568a9",
-    "offset": 451,
+    "offset": 453,
     "attendance": 72662,
     "clock": "00:38",
     "distance": 12,
@@ -174,7 +174,7 @@
   },
   "driveChart": {
     "gameId": "abdfe9fb-4feb-11f1-abca-2c54536568a9",
-    "offset": 451,
+    "offset": 453,
     "drives": [
       {
         "sequence": 1,
@@ -9494,8 +9494,8 @@
         "nextPlayIsGoalToGo": false,
         "prePlayByPlay": "KC  3-12  LAR 31",
         "playDeleted": false,
-        "playDescription": "(1:38) (Shotgun) P.Mahomes pass incomplete short left to T.Kelce.",
-        "playDescriptionWithJerseyNumbers": "(1:38) (Shotgun) 15-P.Mahomes pass incomplete short left to 87-T.Kelce.",
+        "playDescription": "(1:38) (Shotgun) P.Mahomes pass incomplete short left to T.Kelce.  The penalty was assisted by replay.",
+        "playDescriptionWithJerseyNumbers": "(1:38) (Shotgun) 15-P.Mahomes pass incomplete short left to 87-T.Kelce.  The penalty was assisted by replay.",
         "playEndTime": "2026-12-04T03:22:00.973Z",
         "playIsEndOfQuarter": false,
         "playIsGoalToGo": false,

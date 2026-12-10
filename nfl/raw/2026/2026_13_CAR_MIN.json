@@ -106,7 +106,7 @@
   "version": 7,
   "summary": {
     "gameId": "ac017212-4feb-11f1-abca-2c54536568a9",
-    "offset": 534,
+    "offset": 538,
     "attendance": 66877,
     "clock": "00:37",
     "distance": 13,
@@ -154,7 +154,7 @@
   },
   "driveChart": {
     "gameId": "ac017212-4feb-11f1-abca-2c54536568a9",
-    "offset": 534,
+    "offset": 538,
     "drives": [
       {
         "sequence": 1,
@@ -713,8 +713,8 @@
         "nextPlayIsGoalToGo": false,
         "prePlayByPlay": "CAR  KO  CAR 35",
         "playDeleted": false,
-        "playDescription": "R.Fitzgerald kicks 63 yards from CAR 35 to MIN 2. T.Felton to MIN 26 for 24 yards (B.Martin-Scott).\r\nPENALTY on MIN-J.Golday, Offensive Holding, 10 yards, enforced at MIN 26.",
-        "playDescriptionWithJerseyNumbers": "10-R.Fitzgerald kicks 63 yards from CAR 35 to MIN 2. 13-T.Felton to MIN 26 for 24 yards (54-B.Martin-Scott).\r\nPENALTY on MIN-41-J.Golday, Offensive Holding, 10 yards, enforced at MIN 26.",
+        "playDescription": "R.Fitzgerald kicks 63 yards from CAR 35 to MIN 2. T.Felton to MIN 31 for 29 yards (B.Martin-Scott).\r\nPENALTY on MIN-J.Golday, Offensive Holding, 10 yards, enforced at MIN 26.",
+        "playDescriptionWithJerseyNumbers": "10-R.Fitzgerald kicks 63 yards from CAR 35 to MIN 2. 13-T.Felton to MIN 31 for 29 yards (54-B.Martin-Scott).\r\nPENALTY on MIN-41-J.Golday, Offensive Holding, 10 yards, enforced at MIN 26.",
         "playEndTime": "2026-12-06T21:26:03.730Z",
         "playIsEndOfQuarter": false,
         "playIsGoalToGo": false,

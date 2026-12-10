@@ -106,7 +106,7 @@
   "version": 7,
   "summary": {
     "gameId": "ac016c40-4feb-11f1-abca-2c54536568a9",
-    "offset": 497,
+    "offset": 500,
     "attendance": 55200,
     "clock": "00:41",
     "distance": 11,
@@ -154,7 +154,7 @@
   },
   "driveChart": {
     "gameId": "ac016c40-4feb-11f1-abca-2c54536568a9",
-    "offset": 497,
+    "offset": 500,
     "drives": [
       {
         "sequence": 1,
@@ -1122,8 +1122,8 @@
         "nextPlayIsGoalToGo": false,
         "prePlayByPlay": "AZ  2-10  AZ 43",
         "playDeleted": false,
-        "playDescription": "(13:01) (Shotgun) K.Slovis pass incomplete deep right to T.McBride (J.Carter).",
-        "playDescriptionWithJerseyNumbers": "(13:01) (Shotgun) 15-K.Slovis pass incomplete deep right to 85-T.McBride (98-J.Carter).",
+        "playDescription": "(13:01) (Shotgun) K.Slovis pass incomplete deep right to T.McBride (A.Mukuba).",
+        "playDescriptionWithJerseyNumbers": "(13:01) (Shotgun) 15-K.Slovis pass incomplete deep right to 85-T.McBride (24-A.Mukuba).",
         "playEndTime": "2026-12-06T21:08:04.647Z",
         "playIsEndOfQuarter": false,
         "playIsGoalToGo": false,
@@ -1161,10 +1161,10 @@
           },
           {
             "playStatId": "10330060-3650-1290-0850-003e02d3e927",
-            "gsisPlayerId": "00-0038386",
-            "gsisPlayerName": "J.Carter",
-            "gsisPlayerJerseyNumber": "98",
-            "personId": "32004341-5265-6628-f264-d042e762bc39",
+            "gsisPlayerId": "00-0040749",
+            "gsisPlayerName": "A.Mukuba",
+            "gsisPlayerJerseyNumber": "24",
+            "personId": "32004d55-4b42-6541-924c-0a69b82e6451",
             "statType": 85,
             "teamId": "10403700-b939-3cbd-3d16-24d4d6742fa2",
             "yards": null
@@ -1760,7 +1760,7 @@
       },
       {
         "playId": 336,
-        "clockTime": "08:46",
+        "clockTime": "08:50",
         "down": 3,
         "driveNetYards": 72,
         "drivePlayCount": 13,
@@ -1770,8 +1770,8 @@
         "nextPlayIsGoalToGo": true,
         "prePlayByPlay": "AZ  3-1  PHI 15",
         "playDeleted": false,
-        "playDescription": "(8:46) (No Huddle) K.Slovis up the middle to PHI 9 for 6 yards (C.DeJean).",
-        "playDescriptionWithJerseyNumbers": "(8:46) (No Huddle) 15-K.Slovis up the middle to PHI 9 for 6 yards (33-C.DeJean).",
+        "playDescription": "(8:50) (No Huddle) K.Slovis up the middle to PHI 9 for 6 yards (C.DeJean).",
+        "playDescriptionWithJerseyNumbers": "(8:50) (No Huddle) 15-K.Slovis up the middle to PHI 9 for 6 yards (33-C.DeJean).",
         "playEndTime": "2026-12-06T21:13:03.727Z",
         "playIsEndOfQuarter": false,
         "playIsGoalToGo": false,

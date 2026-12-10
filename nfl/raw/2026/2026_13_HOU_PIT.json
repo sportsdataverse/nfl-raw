@@ -127,7 +127,7 @@
   "version": 7,
   "summary": {
     "gameId": "ac207ad3-4feb-11f1-abca-2c54536568a9",
-    "offset": 452,
+    "offset": 454,
     "attendance": 65838,
     "clock": "00:00",
     "distance": 10,
@@ -175,7 +175,7 @@
   },
   "driveChart": {
     "gameId": "ac207ad3-4feb-11f1-abca-2c54536568a9",
-    "offset": 452,
+    "offset": 454,
     "drives": [
       {
         "sequence": 1,
@@ -6569,16 +6569,16 @@
         "playId": 1965,
         "clockTime": "00:50",
         "down": 2,
-        "driveNetYards": 52,
-        "drivePlayCount": 5,
+        "driveNetYards": 80,
+        "drivePlayCount": 7,
         "driveSequence": 9,
-        "driveTimeOfPossession": "0:31",
+        "driveTimeOfPossession": "0:49",
         "nextPlayType": "PLAY_FROM_SCRIMMAGE",
         "nextPlayIsGoalToGo": false,
         "prePlayByPlay": "PIT  2-10  PIT 20",
         "playDeleted": false,
-        "playDescription": "(:50) (Shotgun) M.Rudolph pass short right to D.Metcalf to PIT 39 for 19 yards (H.To'oTo'o).",
-        "playDescriptionWithJerseyNumbers": "(:50) (Shotgun) 2-M.Rudolph pass short right to 4-D.Metcalf to PIT 39 for 19 yards (39-H.To'oTo'o).",
+        "playDescription": "(:50) (Shotgun) M.Rudolph pass short right to D.Metcalf to PIT 39 for 19 yards (H.To'oTo'o; R.Blankenship).",
+        "playDescriptionWithJerseyNumbers": "(:50) (Shotgun) 2-M.Rudolph pass short right to 4-D.Metcalf to PIT 39 for 19 yards (39-H.To'oTo'o; 6-R.Blankenship).",
         "playEndTime": "2026-12-07T02:36:49.927Z",
         "playIsEndOfQuarter": false,
         "playIsGoalToGo": false,
@@ -6655,12 +6655,22 @@
             "yards": 12
           },
           {
-            "playStatId": "10330060-3691-9650-0790-007a34f44c8a",
+            "playStatId": "10330060-3691-9650-0820-007d3d166d52",
             "gsisPlayerId": "00-0038599",
             "gsisPlayerName": "H.To'oTo'o",
             "gsisPlayerJerseyNumber": "39",
             "personId": "3200544f-4f67-5714-6435-02b19e1c75f0",
-            "statType": 79,
+            "statType": 82,
+            "teamId": "10402120-b0bc-693d-098a-803014096eb0",
+            "yards": null
+          },
+          {
+            "playStatId": "10330060-3691-9650-0820-0081d8ca84cd",
+            "gsisPlayerId": "00-0037130",
+            "gsisPlayerName": "R.Blankenship",
+            "gsisPlayerJerseyNumber": "06",
+            "personId": "3200424c-4173-5451-f5c6-520ce2fbefa3",
+            "statType": 82,
             "teamId": "10402120-b0bc-693d-098a-803014096eb0",
             "yards": null
           }
