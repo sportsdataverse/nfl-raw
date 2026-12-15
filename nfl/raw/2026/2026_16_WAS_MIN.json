@@ -10,17 +10,41 @@
     "currentLogo": "https://static.www.nfl.com/{formatInstructions}/league/api/clubs/logos/WAS",
     "fullName": "Washington Commanders"
   },
-  "category": null,
-  "hideCategory": false,
-  "date": null,
-  "time": null,
+  "category": "NFLN",
+  "hideCategory": true,
+  "date": "2026-12-27",
+  "time": "2026-12-27T01:00:00Z",
   "broadcastInfo": {
-    "homeNetworkChannels": [],
-    "awayNetworkChannels": [],
+    "homeNetworkChannels": [
+      "NFL NETWORK"
+    ],
+    "awayNetworkChannels": [
+      "NFL NETWORK"
+    ],
     "internationalWatchOptions": [],
-    "streamingNetworks": [],
-    "territory": null,
+    "streamingNetworks": [
+      {
+        "hostNetwork": "NFLN",
+        "networks": [
+          "NFLN"
+        ],
+        "streamType": "en-pri"
+      }
+    ],
+    "territory": "NATIONAL",
     "audioNetworks": [
+      {
+        "audience": "AUDIO_NETWORK_AUDIENCE_WESTWOOD_ONE",
+        "languages": [
+          "en"
+        ]
+      },
+      {
+        "audience": "AUDIO_NETWORK_AUDIENCE_ENTRAVISION",
+        "languages": [
+          "es"
+        ]
+      },
       {
         "audience": "AUDIO_NETWORK_AUDIENCE_HOME",
         "languages": [
@@ -91,7 +115,7 @@
     }
   ],
   "extensions": [],
-  "version": 8,
+  "version": 13,
   "summary": null,
   "driveChart": null,
   "replays": null,

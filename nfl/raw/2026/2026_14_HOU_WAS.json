@@ -106,12 +106,12 @@
   "version": 7,
   "summary": {
     "gameId": "ac4122e2-4feb-11f1-abca-2c54536568a9",
-    "offset": 617,
+    "offset": 620,
     "attendance": 62581,
     "clock": "02:32",
     "distance": 10,
     "down": 1,
-    "gameBookUrl": "https://static.www.nfl.com/image/upload/v1797196485/gamecenter/ac4122e2-4feb-11f1-abca-2c54536568a9.pdf",
+    "gameBookUrl": "https://static.www.nfl.com/image/upload/v1797247466/gamecenter/ac4122e2-4feb-11f1-abca-2c54536568a9.pdf",
     "isGoalToGo": false,
     "isRedZone": false,
     "phase": "FINAL_OVERTIME",
@@ -154,7 +154,7 @@
   },
   "driveChart": {
     "gameId": "ac4122e2-4feb-11f1-abca-2c54536568a9",
-    "offset": 617,
+    "offset": 620,
     "drives": [
       {
         "sequence": 1,

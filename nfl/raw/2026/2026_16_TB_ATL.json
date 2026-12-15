@@ -12,14 +12,28 @@
   },
   "category": null,
   "hideCategory": false,
-  "date": null,
-  "time": null,
+  "date": "2026-12-27",
+  "time": "2026-12-27T18:00:00Z",
   "broadcastInfo": {
-    "homeNetworkChannels": [],
-    "awayNetworkChannels": [],
+    "homeNetworkChannels": [
+      "CBS",
+      "CBS"
+    ],
+    "awayNetworkChannels": [
+      "CBS",
+      "CBS"
+    ],
     "internationalWatchOptions": [],
-    "streamingNetworks": [],
-    "territory": null,
+    "streamingNetworks": [
+      {
+        "hostNetwork": "CBS",
+        "networks": [
+          "CBS"
+        ],
+        "streamType": "en-pri"
+      }
+    ],
+    "territory": "REGIONAL",
     "audioNetworks": [
       {
         "audience": "AUDIO_NETWORK_AUDIENCE_HOME",
@@ -52,7 +66,7 @@
   "externalIds": [
     {
       "source": "elias",
-      "id": "2026122600"
+      "id": "2026122712"
     },
     {
       "source": "gsis",
@@ -79,7 +93,7 @@
     }
   ],
   "extensions": [],
-  "version": 8,
+  "version": 12,
   "summary": null,
   "driveChart": null,
   "replays": null,
