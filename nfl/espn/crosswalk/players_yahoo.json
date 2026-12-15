@@ -332711,6 +332711,19 @@
 {
 "season": 2026,
 "espn_team_id": "23",
+"espn_athlete_id": "4240759",
+"espn_full_name": "Esezi Otomewo",
+"espn_jersey": "93",
+"yahoo_team_id": "nfl.t.23",
+"yahoo_player_id": "nfl.p.34121",
+"yahoo_player_name": "Esezi Otomewo",
+"yahoo_jersey": "93",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "23",
 "espn_athlete_id": "4431533",
 "espn_full_name": "Gabriel Rubio",
 "espn_jersey": "96",
@@ -337690,6 +337703,19 @@
 {
 "season": 2026,
 "espn_team_id": "30",
+"espn_athlete_id": "4608929",
+"espn_full_name": "Emmanuel Pregnon",
+"espn_jersey": "75",
+"yahoo_team_id": "nfl.t.30",
+"yahoo_player_id": "nfl.p.42710",
+"yahoo_player_name": "Emmanuel Pregnon",
+"yahoo_jersey": "75",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "30",
 "espn_athlete_id": "2970716",
 "espn_full_name": "Eric Murray",
 "espn_jersey": "29",
@@ -337723,6 +337749,19 @@
 "yahoo_player_id": "nfl.p.31170",
 "yahoo_player_name": "Foyesade Oluokun",
 "yahoo_jersey": "23",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "30",
+"espn_athlete_id": "4241985",
+"espn_full_name": "J.K. Dobbins",
+"espn_jersey": "17",
+"yahoo_team_id": "nfl.t.30",
+"yahoo_player_id": "nfl.p.32725",
+"yahoo_player_name": "J.K. Dobbins",
+"yahoo_jersey": "17",
 "match_method": "exact_name",
 "match_confidence": 1.0
 },
