@@ -150126,7 +150126,7 @@
 "week": 14,
 "kickoff_utc": "2026-12-14T01:20Z",
 "neutral_site": false,
-"status": "STATUS_IN_PROGRESS",
+"status": "STATUS_FINAL",
 "home_espn_team_id": "9",
 "home_espn_abbr": "GB",
 "home_name": "Green Bay Packers",
@@ -150146,7 +150146,7 @@
 "week": 14,
 "kickoff_utc": "2026-12-15T01:15Z",
 "neutral_site": false,
-"status": "STATUS_SCHEDULED",
+"status": "STATUS_FINAL",
 "home_espn_team_id": "30",
 "home_espn_abbr": "JAX",
 "home_name": "Jacksonville Jaguars",
@@ -150573,11 +150573,11 @@
 "away_espn_team_id": "29",
 "away_espn_abbr": "CAR",
 "away_name": "Carolina Panthers",
-"game_id": null,
-"shield_game_id": null,
-"home_nflverse": null,
-"away_nflverse": null,
-"match": "unmatched"
+"game_id": "2026_16_CAR_PIT",
+"shield_game_id": "ac9e330f-4feb-11f1-abca-2c54536568a9",
+"home_nflverse": "PIT",
+"away_nflverse": "CAR",
+"match": "date"
 },
 {
 "espn_event_id": 401873145,
@@ -150593,11 +150593,11 @@
 "away_espn_team_id": "4",
 "away_espn_abbr": "CIN",
 "away_name": "Cincinnati Bengals",
-"game_id": null,
-"shield_game_id": null,
-"home_nflverse": null,
-"away_nflverse": null,
-"match": "unmatched"
+"game_id": "2026_16_CIN_IND",
+"shield_game_id": "ac7f7ddf-4feb-11f1-abca-2c54536568a9",
+"home_nflverse": "IND",
+"away_nflverse": "CIN",
+"match": "date"
 },
 {
 "espn_event_id": 401873146,
@@ -150613,11 +150613,11 @@
 "away_espn_team_id": "27",
 "away_espn_abbr": "TB",
 "away_name": "Tampa Bay Buccaneers",
-"game_id": null,
-"shield_game_id": null,
-"home_nflverse": null,
-"away_nflverse": null,
-"match": "unmatched"
+"game_id": "2026_16_TB_ATL",
+"shield_game_id": "ac7f7b15-4feb-11f1-abca-2c54536568a9",
+"home_nflverse": "ATL",
+"away_nflverse": "TB",
+"match": "date"
 },
 {
 "espn_event_id": 401873147,
@@ -150633,11 +150633,11 @@
 "away_espn_team_id": "28",
 "away_espn_abbr": "WSH",
 "away_name": "Washington Commanders",
-"game_id": null,
-"shield_game_id": null,
-"home_nflverse": null,
-"away_nflverse": null,
-"match": "unmatched"
+"game_id": "2026_16_WAS_MIN",
+"shield_game_id": "ac9e2a00-4feb-11f1-abca-2c54536568a9",
+"home_nflverse": "MIN",
+"away_nflverse": "WAS",
+"match": "date"
 },
 {
 "espn_event_id": 401873148,
