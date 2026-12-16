@@ -106,7 +106,7 @@
   "version": 7,
   "summary": {
     "gameId": "ac2094c8-4feb-11f1-abca-2c54536568a9",
-    "offset": 526,
+    "offset": 533,
     "attendance": 72926,
     "clock": "00:00",
     "distance": 10,
@@ -154,7 +154,7 @@
   },
   "driveChart": {
     "gameId": "ac2094c8-4feb-11f1-abca-2c54536568a9",
-    "offset": 526,
+    "offset": 533,
     "drives": [
       {
         "sequence": 1,
@@ -2565,8 +2565,8 @@
         "nextPlayIsGoalToGo": false,
         "prePlayByPlay": "DEN  1-10  DEN 35",
         "playDeleted": false,
-        "playDescription": "(5:23) (Shotgun) B.Nix pass short left to J.Waddle to 50 for 15 yards (D.Davis; D.Belton).",
-        "playDescriptionWithJerseyNumbers": "(5:23) (Shotgun) 10-B.Nix pass short left to 17-J.Waddle to 50 for 15 yards (56-D.Davis; 6-D.Belton).",
+        "playDescription": "(5:23) (Shotgun) B.Nix pass short left to J.Waddle to 50 for 15 yards (D.Davis).",
+        "playDescriptionWithJerseyNumbers": "(5:23) (Shotgun) 10-B.Nix pass short left to 17-J.Waddle to 50 for 15 yards (56-D.Davis).",
         "playEndTime": "2026-12-13T18:32:49.327Z",
         "playIsEndOfQuarter": false,
         "playIsGoalToGo": false,
@@ -2643,22 +2643,12 @@
             "yards": 18
           },
           {
-            "playStatId": "10330060-3770-6750-0820-0073fbc24058",
+            "playStatId": "10330060-3770-6750-0790-0071b9ea42ea",
             "gsisPlayerId": "00-0029607",
             "gsisPlayerName": "D.Davis",
             "gsisPlayerJerseyNumber": "56",
             "personId": "32004441-5626-2404-80ee-7e2bd72b20d4",
-            "statType": 82,
-            "teamId": "10403430-1bc3-42c4-c7d8-39f38aed5f12",
-            "yards": null
-          },
-          {
-            "playStatId": "10330060-3770-6750-0820-0086fca5affb",
-            "gsisPlayerId": "00-0038123",
-            "gsisPlayerName": "D.Belton",
-            "gsisPlayerJerseyNumber": "06",
-            "personId": "32004245-4c77-9644-30b4-fa0c97f77e59",
-            "statType": 82,
+            "statType": 79,
             "teamId": "10403430-1bc3-42c4-c7d8-39f38aed5f12",
             "yards": null
           }
@@ -4633,8 +4623,8 @@
         "nextPlayIsGoalToGo": false,
         "prePlayByPlay": "NYJ  2-10  DEN 38",
         "playDeleted": false,
-        "playDescription": "(9:25) (Shotgun) B.Allen right tackle to DEN 37 for 1 yard (J.Cooper).",
-        "playDescriptionWithJerseyNumbers": "(9:25) (Shotgun) 0-B.Allen right tackle to DEN 37 for 1 yard (0-J.Cooper).",
+        "playDescription": "(9:25) (Shotgun) B.Allen right tackle to DEN 37 for 1 yard (J.Cooper; A.Singleton).",
+        "playDescriptionWithJerseyNumbers": "(9:25) (Shotgun) 0-B.Allen right tackle to DEN 37 for 1 yard (0-J.Cooper; 49-A.Singleton).",
         "playEndTime": "2026-12-13T18:59:58.987Z",
         "playIsEndOfQuarter": false,
         "playIsGoalToGo": false,
@@ -4661,12 +4651,22 @@
             "yards": 1
           },
           {
-            "playStatId": "10330060-3771-3920-0790-00243bbf9e6b",
+            "playStatId": "10330060-3771-3920-0820-0028d606df8e",
             "gsisPlayerId": "00-0036952",
             "gsisPlayerName": "J.Cooper",
             "gsisPlayerJerseyNumber": "00",
             "personId": "3200434f-4f61-7139-8fe8-37197ea670fa",
-            "statType": 79,
+            "statType": 82,
+            "teamId": "10401400-b89b-96e5-55d1-caa7e18de3d8",
+            "yards": null
+          },
+          {
+            "playStatId": "10330060-3771-3920-0820-00341739bc9f",
+            "gsisPlayerId": "00-0031898",
+            "gsisPlayerName": "A.Singleton",
+            "gsisPlayerJerseyNumber": "49",
+            "personId": "32005349-4e35-0252-3d2d-f2edddb47f5f",
+            "statType": 82,
             "teamId": "10401400-b89b-96e5-55d1-caa7e18de3d8",
             "yards": null
           }
@@ -8901,8 +8901,8 @@
         "nextPlayIsGoalToGo": false,
         "prePlayByPlay": "DEN  1-10  DEN 42",
         "playDeleted": false,
-        "playDescription": "(8:11) (Shotgun) B.Nix pass incomplete short right to C.Sutton (T.Sweat).",
-        "playDescriptionWithJerseyNumbers": "(8:11) (Shotgun) 10-B.Nix pass incomplete short right to 14-C.Sutton (99-T.Sweat).",
+        "playDescription": "(8:11) (No Huddle, Shotgun) B.Nix pass incomplete short right to C.Sutton (T.Sweat).",
+        "playDescriptionWithJerseyNumbers": "(8:11) (No Huddle, Shotgun) 10-B.Nix pass incomplete short right to 14-C.Sutton (99-T.Sweat).",
         "playEndTime": "2026-12-13T20:06:27.300Z",
         "playIsEndOfQuarter": false,
         "playIsGoalToGo": false,
@@ -14120,8 +14120,8 @@
         "nextPlayIsGoalToGo": false,
         "prePlayByPlay": "DEN  2-10  DEN 43",
         "playDeleted": false,
-        "playDescription": "(:24) (Shotgun) B.Nix pass deep right to T.Franklin to NYJ 20 for 37 yards (B.Stephens) [W.McDonald].",
-        "playDescriptionWithJerseyNumbers": "(:24) (Shotgun) 10-B.Nix pass deep right to 11-T.Franklin to NYJ 20 for 37 yards (21-B.Stephens) [9-W.McDonald].",
+        "playDescription": "(:24) (Shotgun) B.Nix pass deep left to T.Franklin to NYJ 20 for 37 yards (B.Stephens) [W.McDonald].",
+        "playDescriptionWithJerseyNumbers": "(:24) (Shotgun) 10-B.Nix pass deep left to 11-T.Franklin to NYJ 20 for 37 yards (21-B.Stephens) [9-W.McDonald].",
         "playEndTime": "2026-12-13T21:20:29Z",
         "playIsEndOfQuarter": false,
         "playIsGoalToGo": false,

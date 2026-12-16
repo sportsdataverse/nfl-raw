@@ -106,7 +106,7 @@
   "version": 7,
   "summary": {
     "gameId": "ac2091af-4feb-11f1-abca-2c54536568a9",
-    "offset": 541,
+    "offset": 543,
     "attendance": 65999,
     "clock": "00:39",
     "distance": 12,
@@ -154,7 +154,7 @@
   },
   "driveChart": {
     "gameId": "ac2091af-4feb-11f1-abca-2c54536568a9",
-    "offset": 541,
+    "offset": 543,
     "drives": [
       {
         "sequence": 1,
@@ -12853,13 +12853,13 @@
         "driveNetYards": 8,
         "drivePlayCount": 4,
         "driveSequence": 20,
-        "driveTimeOfPossession": "0:21",
+        "driveTimeOfPossession": "0:20",
         "nextPlayType": "PLAY_FROM_SCRIMMAGE",
         "nextPlayIsGoalToGo": false,
         "prePlayByPlay": "CHI  3-9  MIA 34",
         "playDeleted": false,
-        "playDescription": "(2:16) (Shotgun) C.Williams pass incomplete short middle to K.Raymond.",
-        "playDescriptionWithJerseyNumbers": "(2:16) (Shotgun) 18-C.Williams pass incomplete short middle to 14-K.Raymond.",
+        "playDescription": "(2:16) (Shotgun) C.Williams pass incomplete short left to K.Raymond.",
+        "playDescriptionWithJerseyNumbers": "(2:16) (Shotgun) 18-C.Williams pass incomplete short left to 14-K.Raymond.",
         "playEndTime": "2026-12-13T21:01:24.937Z",
         "playIsEndOfQuarter": false,
         "playIsGoalToGo": false,

@@ -100,7 +100,7 @@
   "version": 7,
   "summary": {
     "gameId": "ac208548-4feb-11f1-abca-2c54536568a9",
-    "offset": 598,
+    "offset": 602,
     "attendance": 68737,
     "clock": "00:00",
     "distance": 10,
@@ -148,7 +148,7 @@
   },
   "driveChart": {
     "gameId": "ac208548-4feb-11f1-abca-2c54536568a9",
-    "offset": 598,
+    "offset": 602,
     "drives": [
       {
         "sequence": 1,
@@ -3289,8 +3289,8 @@
         "nextPlayIsGoalToGo": true,
         "prePlayByPlay": "BAL  2-Goal  TB 4",
         "playDeleted": false,
-        "playDescription": "(4:49) Direct snap to D.Henry.  D.Henry right tackle to TB 5 for -1 yards (C.Kancey).",
-        "playDescriptionWithJerseyNumbers": "(4:49) Direct snap to 22-D.Henry.  22-D.Henry right tackle to TB 5 for -1 yards (94-C.Kancey).",
+        "playDescription": "(4:49) (Shotgun) Direct snap to D.Henry.  D.Henry right tackle to TB 5 for -1 yards (C.Kancey).",
+        "playDescriptionWithJerseyNumbers": "(4:49) (Shotgun) Direct snap to 22-D.Henry.  22-D.Henry right tackle to TB 5 for -1 yards (94-C.Kancey).",
         "playEndTime": "2026-12-13T18:34:44.660Z",
         "playIsEndOfQuarter": false,
         "playIsGoalToGo": true,
@@ -13106,8 +13106,8 @@
         "nextPlayIsGoalToGo": false,
         "prePlayByPlay": "BAL  2-8  TB 41",
         "playDeleted": false,
-        "playDescription": "(2:04) J.Brissett pass short right intended for M.Hibner INTERCEPTED by A.Muhammad at TB 44. A.Muhammad to TB 44 for no gain (E.Sarratt).",
-        "playDescriptionWithJerseyNumbers": "(2:04) 11-J.Brissett pass short right intended for 88-M.Hibner INTERCEPTED by 97-A.Muhammad at TB 44. 97-A.Muhammad to TB 44 for no gain (13-E.Sarratt).",
+        "playDescription": "(2:04) J.Brissett pass short right intended for M.Hibner INTERCEPTED by A.Muhammad at TB 44. A.Muhammad to TB 47 for 3 yards (E.Sarratt).\r\nThe Replay Official reviewed the runner was not down by contact ruling, and the play was REVERSED.\r\nJ.Brissett pass short right intended for M.Hibner INTERCEPTED by A.Muhammad at TB 44. A.Muhammad to TB 44 for no gain (E.Sarratt).",
+        "playDescriptionWithJerseyNumbers": "(2:04) 11-J.Brissett pass short right intended for 88-M.Hibner INTERCEPTED by 97-A.Muhammad at TB 44. 97-A.Muhammad to TB 47 for 3 yards (13-E.Sarratt).\r\nThe Replay Official reviewed the runner was not down by contact ruling, and the play was REVERSED.\r\n11-J.Brissett pass short right intended for 88-M.Hibner INTERCEPTED by 97-A.Muhammad at TB 44. 97-A.Muhammad to TB 44 for no gain (13-E.Sarratt).",
         "playEndTime": "2026-12-13T21:08:54.727Z",
         "playIsEndOfQuarter": false,
         "playIsGoalToGo": false,

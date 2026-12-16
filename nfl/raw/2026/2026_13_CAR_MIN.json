@@ -106,7 +106,7 @@
   "version": 7,
   "summary": {
     "gameId": "ac017212-4feb-11f1-abca-2c54536568a9",
-    "offset": 538,
+    "offset": 542,
     "attendance": 66877,
     "clock": "00:37",
     "distance": 13,
@@ -154,7 +154,7 @@
   },
   "driveChart": {
     "gameId": "ac017212-4feb-11f1-abca-2c54536568a9",
-    "offset": 538,
+    "offset": 542,
     "drives": [
       {
         "sequence": 1,
@@ -2446,8 +2446,8 @@
         "nextPlayIsGoalToGo": false,
         "prePlayByPlay": "MIN  2-2  MIN 40",
         "playDeleted": false,
-        "playDescription": "(3:30) J.Mason left end to MIN 36 for -4 yards (T.Moehrig, D.Lloyd).",
-        "playDescriptionWithJerseyNumbers": "(3:30) 27-J.Mason left end to MIN 36 for -4 yards (7-T.Moehrig, 55-D.Lloyd).",
+        "playDescription": "(3:30) J.Mason left end to MIN 36 for -4 yards (D.Lloyd).",
+        "playDescriptionWithJerseyNumbers": "(3:30) 27-J.Mason left end to MIN 36 for -4 yards (55-D.Lloyd).",
         "playEndTime": "2026-12-06T21:48:18.500Z",
         "playIsEndOfQuarter": false,
         "playIsGoalToGo": false,
@@ -2484,41 +2484,31 @@
             "yards": -4
           },
           {
-            "playStatId": "10330060-3670-6480-0800-0031547bcef8",
-            "gsisPlayerId": "00-0036962",
-            "gsisPlayerName": "T.Moehrig",
-            "gsisPlayerJerseyNumber": "07",
-            "personId": "32004d4f-4564-3641-45c8-b595868c0420",
-            "statType": 80,
-            "teamId": "10400750-259b-33ac-eee3-a3852e83cd1f",
-            "yards": null
-          },
-          {
-            "playStatId": "10330060-3670-6480-0820-004f77101e8b",
+            "playStatId": "10330060-3670-6480-0790-00374f4c5a75",
             "gsisPlayerId": "00-0037244",
             "gsisPlayerName": "D.Lloyd",
             "gsisPlayerJerseyNumber": "55",
             "personId": "32004c4c-4f33-9464-66e8-761a50bda0c2",
-            "statType": 82,
+            "statType": 79,
             "teamId": "10400750-259b-33ac-eee3-a3852e83cd1f",
             "yards": null
           },
           {
-            "playStatId": "10330060-3670-6480-1200-005137db4c08",
-            "gsisPlayerId": "00-0036962",
-            "gsisPlayerName": "T.Moehrig",
-            "gsisPlayerJerseyNumber": "07",
-            "personId": "32004d4f-4564-3641-45c8-b595868c0420",
+            "playStatId": "10330060-3670-6480-1200-0049780d006d",
+            "gsisPlayerId": "00-0037244",
+            "gsisPlayerName": "D.Lloyd",
+            "gsisPlayerJerseyNumber": "55",
+            "personId": "32004c4c-4f33-9464-66e8-761a50bda0c2",
             "statType": 120,
             "teamId": "10400750-259b-33ac-eee3-a3852e83cd1f",
             "yards": null
           },
           {
-            "playStatId": "10330060-3670-6480-4020-006ae5b0260e",
-            "gsisPlayerId": "00-0036962",
-            "gsisPlayerName": "T.Moehrig",
-            "gsisPlayerJerseyNumber": "07",
-            "personId": "32004d4f-4564-3641-45c8-b595868c0420",
+            "playStatId": "10330060-3670-6480-4020-005c62c1b527",
+            "gsisPlayerId": "00-0037244",
+            "gsisPlayerName": "D.Lloyd",
+            "gsisPlayerJerseyNumber": "55",
+            "personId": "32004c4c-4f33-9464-66e8-761a50bda0c2",
             "statType": 402,
             "teamId": "10400750-259b-33ac-eee3-a3852e83cd1f",
             "yards": 4
