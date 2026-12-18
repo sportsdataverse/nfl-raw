@@ -10,7 +10,7 @@
     "currentLogo": "https://static.www.nfl.com/{formatInstructions}/league/api/clubs/logos/BUF",
     "fullName": "Buffalo Bills"
   },
-  "category": null,
+  "category": "NETFLIX",
   "hideCategory": false,
   "date": "2026-12-25",
   "time": "2026-12-25T21:30:00Z",
@@ -29,6 +29,13 @@
           "NETFLIX"
         ],
         "streamType": "en-pri"
+      },
+      {
+        "hostNetwork": "NETFLIXSPANISH",
+        "networks": [
+          "NETFLIXSPANISH"
+        ],
+        "streamType": "es-alt-1"
       }
     ],
     "territory": "NATIONAL",
@@ -109,7 +116,7 @@
     }
   ],
   "extensions": [],
-  "version": 7,
+  "version": 9,
   "summary": null,
   "driveChart": null,
   "replays": null,
