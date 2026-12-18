@@ -333673,6 +333673,32 @@
 {
 "season": 2026,
 "espn_team_id": "24",
+"espn_athlete_id": "4685272",
+"espn_full_name": "Lander Barton",
+"espn_jersey": "57",
+"yahoo_team_id": "nfl.t.24",
+"yahoo_player_id": "nfl.p.42933",
+"yahoo_player_name": "Lander Barton",
+"yahoo_jersey": "57",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "24",
+"espn_athlete_id": "4682789",
+"espn_full_name": "Logan Taylor",
+"espn_jersey": "65",
+"yahoo_team_id": "nfl.t.24",
+"yahoo_player_id": "nfl.p.42824",
+"yahoo_player_name": "Logan Taylor",
+"yahoo_jersey": "65",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "24",
 "espn_athlete_id": "4431467",
 "espn_full_name": "Marlowe Wax",
 "espn_jersey": "58",
@@ -334226,6 +334252,19 @@
 "yahoo_player_id": "nfl.p.40265",
 "yahoo_player_name": "Jalen Graham",
 "yahoo_jersey": "41",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "25",
+"espn_athlete_id": "4683155",
+"espn_full_name": "Jalen Stroman",
+"espn_jersey": "38",
+"yahoo_team_id": "nfl.t.25",
+"yahoo_player_id": "nfl.p.42967",
+"yahoo_player_name": "Jalen Stroman",
+"yahoo_jersey": "38",
 "match_method": "exact_name",
 "match_confidence": 1.0
 },
