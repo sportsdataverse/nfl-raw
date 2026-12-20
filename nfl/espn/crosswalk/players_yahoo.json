@@ -318112,6 +318112,19 @@
 {
 "season": 2026,
 "espn_team_id": "3",
+"espn_athlete_id": "5150662",
+"espn_full_name": "Hayden Large",
+"espn_jersey": "43O",
+"yahoo_team_id": "nfl.t.3",
+"yahoo_player_id": "nfl.p.43027",
+"yahoo_player_name": "Hayden Large",
+"yahoo_jersey": "43",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "3",
 "espn_athlete_id": "3122797",
 "espn_full_name": "Isaac Yiadom",
 "espn_jersey": "16",
@@ -318385,6 +318398,19 @@
 {
 "season": 2026,
 "espn_team_id": "3",
+"espn_athlete_id": "4682641",
+"espn_full_name": "Marlen Sewell",
+"espn_jersey": "36D",
+"yahoo_team_id": "nfl.t.3",
+"yahoo_player_id": "nfl.p.43282",
+"yahoo_player_name": "Marlen Sewell",
+"yahoo_jersey": "27",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "3",
 "espn_athlete_id": "3134690",
 "espn_full_name": "Montez Sweat",
 "espn_jersey": "98",
@@ -318523,7 +318549,7 @@
 "yahoo_player_name": "Skyler Thomas",
 "yahoo_jersey": null,
 "match_method": "exact_name",
-"match_confidence": 0.7143
+"match_confidence": 0.75
 },
 {
 "season": 2026,
@@ -331118,7 +331144,7 @@
 "yahoo_team_id": "nfl.t.21",
 "yahoo_player_id": "nfl.p.41381",
 "yahoo_player_name": "Gabe Hall",
-"yahoo_jersey": null,
+"yahoo_jersey": "96",
 "match_method": "exact_name",
 "match_confidence": 1.0
 },
@@ -334973,6 +334999,19 @@
 {
 "season": 2026,
 "espn_team_id": "26",
+"espn_athlete_id": "4693346",
+"espn_full_name": "Grey Zabel",
+"espn_jersey": "76",
+"yahoo_team_id": "nfl.t.26",
+"yahoo_player_id": "nfl.p.41803",
+"yahoo_player_name": "Grey Zabel",
+"yahoo_jersey": "76",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "26",
 "espn_athlete_id": "3929636",
 "espn_full_name": "Irv Charles",
 "espn_jersey": "85",
@@ -335110,6 +335149,32 @@
 "yahoo_player_id": "nfl.p.28394",
 "yahoo_player_name": "Leonard Williams",
 "yahoo_jersey": "99",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "26",
+"espn_athlete_id": "4431145",
+"espn_full_name": "Maxen Hook",
+"espn_jersey": "43",
+"yahoo_team_id": "nfl.t.26",
+"yahoo_player_id": "nfl.p.42177",
+"yahoo_player_name": "Maxen Hook",
+"yahoo_jersey": "43",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "26",
+"espn_athlete_id": "2094390",
+"espn_full_name": "Michael Dansby",
+"espn_jersey": "37",
+"yahoo_team_id": "nfl.t.26",
+"yahoo_player_id": "nfl.p.42877",
+"yahoo_player_name": "Michael Dansby",
+"yahoo_jersey": "37",
 "match_method": "exact_name",
 "match_confidence": 1.0
 },

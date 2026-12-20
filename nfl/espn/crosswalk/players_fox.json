@@ -195106,6 +195106,19 @@
 {
 "season": 2026,
 "espn_team_id": "3",
+"espn_athlete_id": "5150662",
+"espn_full_name": "Hayden Large",
+"espn_jersey": "43O",
+"fox_team_id": "20",
+"fox_player_id": "329759",
+"fox_player_name": "Hayden Large",
+"fox_jersey": null,
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "3",
 "espn_athlete_id": "3122797",
 "espn_full_name": "Isaac Yiadom",
 "espn_jersey": "16",
@@ -195372,6 +195385,19 @@
 "fox_team_id": "20",
 "fox_player_id": "13967",
 "fox_player_name": "Marcus Davenport",
+"fox_jersey": null,
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "3",
+"espn_athlete_id": "4682641",
+"espn_full_name": "Marlen Sewell",
+"espn_jersey": "36D",
+"fox_team_id": "20",
+"fox_player_id": "329989",
+"fox_player_name": "Marlen Sewell",
 "fox_jersey": null,
 "match_method": "exact_name",
 "match_confidence": 1.0
@@ -211908,6 +211934,32 @@
 "fox_team_id": "14",
 "fox_player_id": "11372",
 "fox_player_name": "Leonard Williams",
+"fox_jersey": null,
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "26",
+"espn_athlete_id": "4431145",
+"espn_full_name": "Maxen Hook",
+"espn_jersey": "43",
+"fox_team_id": "14",
+"fox_player_id": "328948",
+"fox_player_name": "Maxen Hook",
+"fox_jersey": null,
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "26",
+"espn_athlete_id": "2094390",
+"espn_full_name": "Michael Dansby",
+"espn_jersey": "37",
+"fox_team_id": "14",
+"fox_player_id": "329595",
+"fox_player_name": "Michael Dansby",
 "fox_jersey": null,
 "match_method": "exact_name",
 "match_confidence": 1.0
