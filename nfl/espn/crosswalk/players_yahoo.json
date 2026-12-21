@@ -321030,7 +321030,7 @@
 "yahoo_team_id": "nfl.t.7",
 "yahoo_player_id": "nfl.p.32494",
 "yahoo_player_name": "Lil'Jordan Humphrey",
-"yahoo_jersey": "5",
+"yahoo_jersey": null,
 "match_method": "exact_name",
 "match_confidence": 1.0
 },
@@ -332326,7 +332326,7 @@
 "espn_jersey": "53",
 "yahoo_team_id": "nfl.t.22",
 "yahoo_player_id": "nfl.p.43378",
-"yahoo_player_name": "Riley Wilson",
+"yahoo_player_name": "Riley Wilson III",
 "yahoo_jersey": "53",
 "match_method": "exact_name",
 "match_confidence": 1.0
