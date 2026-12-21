@@ -40,12 +40,6 @@
         ]
       },
       {
-        "audience": "AUDIO_NETWORK_AUDIENCE_ENTRAVISION",
-        "languages": [
-          "es"
-        ]
-      },
-      {
         "audience": "AUDIO_NETWORK_AUDIENCE_HOME",
         "languages": [
           "en"
@@ -115,7 +109,7 @@
     }
   ],
   "extensions": [],
-  "version": 13,
+  "version": 14,
   "summary": null,
   "driveChart": null,
   "replays": null,

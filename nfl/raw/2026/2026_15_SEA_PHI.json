@@ -49,12 +49,6 @@
         ]
       },
       {
-        "audience": "AUDIO_NETWORK_AUDIENCE_ENTRAVISION",
-        "languages": [
-          "es"
-        ]
-      },
-      {
         "audience": "AUDIO_NETWORK_AUDIENCE_HOME",
         "languages": [
           "en"
@@ -118,7 +112,7 @@
     }
   ],
   "extensions": [],
-  "version": 7,
+  "version": 8,
   "summary": {
     "gameId": "ac414151-4feb-11f1-abca-2c54536568a9",
     "offset": 418,
