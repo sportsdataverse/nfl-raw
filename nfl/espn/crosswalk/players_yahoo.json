@@ -316747,6 +316747,19 @@
 {
 "season": 2026,
 "espn_team_id": "1",
+"espn_athlete_id": "4427479",
+"espn_full_name": "Jamal Hill",
+"espn_jersey": "45",
+"yahoo_team_id": "nfl.t.1",
+"yahoo_player_id": "nfl.p.41063",
+"yahoo_player_name": "Jamal Hill",
+"yahoo_jersey": null,
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "1",
 "espn_athlete_id": "5081394",
 "espn_full_name": "James Pearce Jr.",
 "espn_jersey": "27",
@@ -319879,6 +319892,19 @@
 },
 {
 "season": 2026,
+"espn_team_id": "5",
+"espn_athlete_id": "4247347",
+"espn_full_name": "Zion Johnson",
+"espn_jersey": "77",
+"yahoo_team_id": "nfl.t.5",
+"yahoo_player_id": "nfl.p.33972",
+"yahoo_player_name": "Zion Johnson",
+"yahoo_jersey": "77",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
 "espn_team_id": "6",
 "espn_athlete_id": "4595352",
 "espn_full_name": "Alijah Clark",
@@ -320082,6 +320108,19 @@
 "yahoo_player_id": "nfl.p.34168",
 "yahoo_player_name": "Derion Kendrick",
 "yahoo_jersey": "15",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "6",
+"espn_athlete_id": "4702577",
+"espn_full_name": "Devin Moore",
+"espn_jersey": "29",
+"yahoo_team_id": "nfl.t.6",
+"yahoo_player_id": "nfl.p.42736",
+"yahoo_player_name": "Devin Moore",
+"yahoo_jersey": "29",
 "match_method": "exact_name",
 "match_confidence": 1.0
 },
@@ -321473,6 +321512,19 @@
 "yahoo_player_id": "nfl.p.33774",
 "yahoo_player_name": "Brock Wright",
 "yahoo_jersey": "89",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "8",
+"espn_athlete_id": "4036335",
+"espn_full_name": "Cedrick Wilson Jr.",
+"espn_jersey": "86",
+"yahoo_team_id": "nfl.t.8",
+"yahoo_player_id": "nfl.p.31178",
+"yahoo_player_name": "Cedrick Wilson Jr.",
+"yahoo_jersey": "80",
 "match_method": "exact_name",
 "match_confidence": 1.0
 },
@@ -323702,6 +323754,19 @@
 {
 "season": 2026,
 "espn_team_id": "11",
+"espn_athlete_id": "4243923",
+"espn_full_name": "Cameron Sample",
+"espn_jersey": "69",
+"yahoo_team_id": "nfl.t.11",
+"yahoo_player_id": "nfl.p.33499",
+"yahoo_player_name": "Cameron Sample",
+"yahoo_jersey": "69",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "11",
 "espn_athlete_id": "3051911",
 "espn_full_name": "Carl Lawson",
 "espn_jersey": "96",
@@ -324066,6 +324131,19 @@
 {
 "season": 2026,
 "espn_team_id": "11",
+"espn_athlete_id": "4240896",
+"espn_full_name": "Micheal Clemons",
+"espn_jersey": "72",
+"yahoo_team_id": "nfl.t.11",
+"yahoo_player_id": "nfl.p.34073",
+"yahoo_player_name": "Micheal Clemons",
+"yahoo_jersey": "72",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "11",
 "espn_athlete_id": "2998565",
 "espn_full_name": "Mo Alie-Cox",
 "espn_jersey": "81",
@@ -324216,6 +324294,19 @@
 "yahoo_player_id": "nfl.p.41799",
 "yahoo_player_name": "Tyler Warren",
 "yahoo_jersey": "84",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "11",
+"espn_athlete_id": "4587724",
+"espn_full_name": "West Weeks",
+"espn_jersey": "47D",
+"yahoo_team_id": "nfl.t.11",
+"yahoo_player_id": "nfl.p.43107",
+"yahoo_player_name": "West Weeks",
+"yahoo_jersey": "47",
 "match_method": "exact_name",
 "match_confidence": 1.0
 },
@@ -325743,6 +325834,19 @@
 {
 "season": 2026,
 "espn_team_id": "14",
+"espn_athlete_id": "4427752",
+"espn_full_name": "Cam Lampkin",
+"espn_jersey": "21",
+"yahoo_team_id": "nfl.t.14",
+"yahoo_player_id": "nfl.p.41527",
+"yahoo_player_name": "Cam Lampkin",
+"yahoo_jersey": "21",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "14",
 "espn_athlete_id": "4242557",
 "espn_full_name": "Colby Parkinson",
 "espn_jersey": "84",
@@ -326770,6 +326874,19 @@
 {
 "season": 2026,
 "espn_team_id": "15",
+"espn_athlete_id": "4695607",
+"espn_full_name": "Junior Tafuna",
+"espn_jersey": "96",
+"yahoo_team_id": "nfl.t.15",
+"yahoo_player_id": "nfl.p.42366",
+"yahoo_player_name": "Junior Tafuna",
+"yahoo_jersey": "96",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "15",
 "espn_athlete_id": "4685246",
 "espn_full_name": "Kaytron Allen",
 "espn_jersey": "30",
@@ -326855,6 +326972,19 @@
 "yahoo_player_id": "nfl.p.40522",
 "yahoo_player_name": "Liam Anderson",
 "yahoo_jersey": "50",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "15",
+"espn_athlete_id": "4429036",
+"espn_full_name": "Major Burns",
+"espn_jersey": "43",
+"yahoo_team_id": "nfl.t.15",
+"yahoo_player_id": "nfl.p.42046",
+"yahoo_player_name": "Major Burns",
+"yahoo_jersey": "43",
 "match_method": "exact_name",
 "match_confidence": 1.0
 },
@@ -328681,6 +328811,19 @@
 {
 "season": 2026,
 "espn_team_id": "18",
+"espn_athlete_id": "4369863",
+"espn_full_name": "Cedric Tillman",
+"espn_jersey": "13",
+"yahoo_team_id": "nfl.t.18",
+"yahoo_player_id": "nfl.p.40093",
+"yahoo_player_name": "Cedric Tillman",
+"yahoo_jersey": "13",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "18",
 "espn_athlete_id": "5208518",
 "espn_full_name": "Charlie Smyth",
 "espn_jersey": "39",
@@ -329325,6 +329468,19 @@
 "yahoo_player_id": "nfl.p.43170",
 "yahoo_player_name": "Ben Mann",
 "yahoo_jersey": "58",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "19",
+"espn_athlete_id": "4566158",
+"espn_full_name": "Ben Sauls",
+"espn_jersey": "30",
+"yahoo_team_id": "nfl.t.19",
+"yahoo_player_id": "nfl.p.42379",
+"yahoo_player_name": "Ben Sauls",
+"yahoo_jersey": "30",
 "match_method": "exact_name",
 "match_confidence": 1.0
 },
@@ -332087,6 +332243,19 @@
 {
 "season": 2026,
 "espn_team_id": "22",
+"espn_athlete_id": "4367199",
+"espn_full_name": "Jon Gaines II",
+"espn_jersey": "71",
+"yahoo_team_id": "nfl.t.22",
+"yahoo_player_id": "nfl.p.40156",
+"yahoo_player_name": "Jon Gaines II",
+"yahoo_jersey": "71",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "22",
 "espn_athlete_id": "4428996",
 "espn_full_name": "Jordan Burch",
 "espn_jersey": "52",
@@ -332308,6 +332477,19 @@
 {
 "season": 2026,
 "espn_team_id": "22",
+"espn_athlete_id": "2579604",
+"espn_full_name": "Phillip Dorsett II",
+"espn_jersey": "23",
+"yahoo_team_id": "nfl.t.22",
+"yahoo_player_id": "nfl.p.28417",
+"yahoo_player_name": "Phillip Dorsett",
+"yahoo_jersey": "23",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "22",
 "espn_athlete_id": "4869132",
 "espn_full_name": "Reggie Virgil",
 "espn_jersey": "82",
@@ -332354,6 +332536,19 @@
 "yahoo_player_id": "nfl.p.33567",
 "yahoo_player_name": "Simi Fehoko",
 "yahoo_jersey": "80",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "22",
+"espn_athlete_id": "4363408",
+"espn_full_name": "Starling Thomas V",
+"espn_jersey": "24",
+"yahoo_team_id": "nfl.t.22",
+"yahoo_player_id": "nfl.p.40593",
+"yahoo_player_name": "Starling Thomas V",
+"yahoo_jersey": "24",
 "match_method": "exact_name",
 "match_confidence": 1.0
 },
@@ -332939,6 +333134,19 @@
 "yahoo_player_id": "nfl.p.42516",
 "yahoo_player_name": "Max Hurleman",
 "yahoo_jersey": "84",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "23",
+"espn_athlete_id": "3123052",
+"espn_full_name": "Michael Badgley",
+"espn_jersey": "91",
+"yahoo_team_id": "nfl.t.23",
+"yahoo_player_id": "nfl.p.31366",
+"yahoo_player_name": "Michael Badgley",
+"yahoo_jersey": "91",
 "match_method": "exact_name",
 "match_confidence": 1.0
 },
@@ -335506,6 +335714,19 @@
 {
 "season": 2026,
 "espn_team_id": "27",
+"espn_athlete_id": "4046551",
+"espn_full_name": "Ben Bredeson",
+"espn_jersey": "68",
+"yahoo_team_id": "nfl.t.27",
+"yahoo_player_id": "nfl.p.32813",
+"yahoo_player_name": "Ben Bredeson",
+"yahoo_jersey": "68",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "27",
 "espn_athlete_id": "4816107",
 "espn_full_name": "Benjamin Morrison",
 "espn_jersey": "21",
@@ -335935,6 +336156,19 @@
 {
 "season": 2026,
 "espn_team_id": "27",
+"espn_athlete_id": "4240589",
+"espn_full_name": "Tristan Wirfs",
+"espn_jersey": "78",
+"yahoo_team_id": "nfl.t.27",
+"yahoo_player_id": "nfl.p.32683",
+"yahoo_player_name": "Tristan Wirfs",
+"yahoo_jersey": "78",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "27",
 "espn_athlete_id": "4428522",
 "espn_full_name": "Tykee Smith",
 "espn_jersey": "23",
@@ -336150,6 +336384,19 @@
 "yahoo_player_id": "nfl.p.32596",
 "yahoo_player_name": "Craig Reynolds",
 "yahoo_jersey": "24",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "28",
+"espn_athlete_id": "3052059",
+"espn_full_name": "Daniel Ekuale",
+"espn_jersey": "93",
+"yahoo_team_id": "nfl.t.28",
+"yahoo_player_id": "nfl.p.31454",
+"yahoo_player_name": "Daniel Ekuale",
+"yahoo_jersey": "93",
 "match_method": "exact_name",
 "match_confidence": 1.0
 },
@@ -338412,6 +338659,19 @@
 "yahoo_player_id": "nfl.p.29279",
 "yahoo_player_name": "Derrick Henry",
 "yahoo_jersey": "22",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "33",
+"espn_athlete_id": "4039050",
+"espn_full_name": "Devin Duvernay",
+"espn_jersey": "18",
+"yahoo_team_id": "nfl.t.33",
+"yahoo_player_id": "nfl.p.32762",
+"yahoo_player_name": "Devin Duvernay",
+"yahoo_jersey": "18",
 "match_method": "exact_name",
 "match_confidence": 1.0
 },
