@@ -12,15 +12,46 @@
   },
   "category": null,
   "hideCategory": false,
-  "date": null,
-  "time": null,
+  "date": "2027-01-03",
+  "time": "2027-01-03T01:00:00Z",
   "broadcastInfo": {
-    "homeNetworkChannels": [],
-    "awayNetworkChannels": [],
+    "homeNetworkChannels": [
+      "PEACOCK"
+    ],
+    "awayNetworkChannels": [
+      "PEACOCK"
+    ],
     "internationalWatchOptions": [],
-    "streamingNetworks": [],
-    "territory": null,
+    "streamingNetworks": [
+      {
+        "hostNetwork": "PEACOCK",
+        "networks": [
+          "PEACOCK"
+        ],
+        "streamType": "en-pri"
+      },
+      {
+        "hostNetwork": "PEACOCKSPANISH",
+        "networks": [
+          "PEACOCKSPANISH"
+        ],
+        "streamType": "es-alt-1"
+      }
+    ],
+    "territory": "NATIONAL",
     "audioNetworks": [
+      {
+        "audience": "AUDIO_NETWORK_AUDIENCE_WESTWOOD_ONE",
+        "languages": [
+          "en"
+        ]
+      },
+      {
+        "audience": "AUDIO_NETWORK_AUDIENCE_ENTRAVISION",
+        "languages": [
+          "es"
+        ]
+      },
       {
         "audience": "AUDIO_NETWORK_AUDIENCE_HOME",
         "languages": [
@@ -91,7 +122,7 @@
     }
   ],
   "extensions": [],
-  "version": 8,
+  "version": 11,
   "summary": null,
   "driveChart": null,
   "replays": null,

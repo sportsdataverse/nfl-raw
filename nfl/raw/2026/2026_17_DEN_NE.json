@@ -12,15 +12,48 @@
   },
   "category": null,
   "hideCategory": false,
-  "date": null,
-  "time": null,
+  "date": "2027-01-04",
+  "time": "2027-01-04T01:20:00Z",
   "broadcastInfo": {
-    "homeNetworkChannels": [],
-    "awayNetworkChannels": [],
+    "homeNetworkChannels": [
+      "NBC",
+      "UNIVERSO"
+    ],
+    "awayNetworkChannels": [
+      "NBC",
+      "UNIVERSO"
+    ],
     "internationalWatchOptions": [],
-    "streamingNetworks": [],
-    "territory": null,
+    "streamingNetworks": [
+      {
+        "hostNetwork": "NBC",
+        "networks": [
+          "NBC"
+        ],
+        "streamType": "en-pri"
+      },
+      {
+        "hostNetwork": "UNIVERSO",
+        "networks": [
+          "UNIVERSO"
+        ],
+        "streamType": "es-alt-1"
+      }
+    ],
+    "territory": "NATIONAL",
     "audioNetworks": [
+      {
+        "audience": "AUDIO_NETWORK_AUDIENCE_WESTWOOD_ONE",
+        "languages": [
+          "en"
+        ]
+      },
+      {
+        "audience": "AUDIO_NETWORK_AUDIENCE_ENTRAVISION",
+        "languages": [
+          "es"
+        ]
+      },
       {
         "audience": "AUDIO_NETWORK_AUDIENCE_HOME",
         "languages": [
@@ -58,7 +91,7 @@
   "externalIds": [
     {
       "source": "elias",
-      "id": "2027010202"
+      "id": "2027010315"
     },
     {
       "source": "gsis",
@@ -85,7 +118,7 @@
     }
   ],
   "extensions": [],
-  "version": 8,
+  "version": 12,
   "summary": null,
   "driveChart": null,
   "replays": null,

@@ -12,14 +12,26 @@
   },
   "category": null,
   "hideCategory": false,
-  "date": null,
-  "time": null,
+  "date": "2027-01-03",
+  "time": "2027-01-03T18:00:00Z",
   "broadcastInfo": {
-    "homeNetworkChannels": [],
-    "awayNetworkChannels": [],
+    "homeNetworkChannels": [
+      "FOX"
+    ],
+    "awayNetworkChannels": [
+      "FOX"
+    ],
     "internationalWatchOptions": [],
-    "streamingNetworks": [],
-    "territory": null,
+    "streamingNetworks": [
+      {
+        "hostNetwork": "FOX",
+        "networks": [
+          "FOX"
+        ],
+        "streamType": "en-pri"
+      }
+    ],
+    "territory": "REGIONAL",
     "audioNetworks": [
       {
         "audience": "AUDIO_NETWORK_AUDIENCE_HOME",
@@ -58,7 +70,7 @@
   "externalIds": [
     {
       "source": "elias",
-      "id": "2027010203"
+      "id": "2027010314"
     },
     {
       "source": "gsis",
@@ -85,7 +97,7 @@
     }
   ],
   "extensions": [],
-  "version": 8,
+  "version": 12,
   "summary": null,
   "driveChart": null,
   "replays": null,
