@@ -94,7 +94,7 @@
   "version": 7,
   "summary": {
     "gameId": "ac605b63-4feb-11f1-abca-2c54536568a9",
-    "offset": 541,
+    "offset": 544,
     "attendance": 58076,
     "clock": "00:17",
     "distance": 11,
@@ -142,7 +142,7 @@
   },
   "driveChart": {
     "gameId": "ac605b63-4feb-11f1-abca-2c54536568a9",
-    "offset": 541,
+    "offset": 544,
     "drives": [
       {
         "sequence": 1,
@@ -4982,7 +4982,7 @@
       },
       {
         "playId": 1488,
-        "clockTime": "12:53",
+        "clockTime": "12:55",
         "down": 4,
         "driveNetYards": -6,
         "drivePlayCount": 3,
@@ -4992,8 +4992,8 @@
         "nextPlayIsGoalToGo": false,
         "prePlayByPlay": "IND  4-16  IND 29",
         "playDeleted": false,
-        "playDescription": "(12:53) R.Sanchez punts 46 yards to TEN 25, Center-L.Rhodes. K.Osborn to TEN 25 for no gain.\r\nPenalty on IND-K.Gushiken, Illegal Shift, offsetting, enforced at IND 29 - No Play.\r\nPenalty on TEN-K.Osborn, Invalid Fair Catch Signal, offsetting.",
-        "playDescriptionWithJerseyNumbers": "(12:53) 8-R.Sanchez punts 46 yards to TEN 25, Center-46-L.Rhodes. 8-K.Osborn to TEN 25 for no gain.\r\nPenalty on IND-34-K.Gushiken, Illegal Shift, offsetting, enforced at IND 29 - No Play.\r\nPenalty on TEN-8-K.Osborn, Invalid Fair Catch Signal, offsetting.",
+        "playDescription": "(12:55) R.Sanchez punts 46 yards to TEN 25, Center-L.Rhodes. K.Osborn to TEN 25 for no gain.\r\nPenalty on IND-K.Gushiken, Illegal Shift, offsetting, enforced at IND 29 - No Play.\r\nPenalty on TEN-K.Osborn, Invalid Fair Catch Signal, offsetting.",
+        "playDescriptionWithJerseyNumbers": "(12:55) 8-R.Sanchez punts 46 yards to TEN 25, Center-46-L.Rhodes. 8-K.Osborn to TEN 25 for no gain.\r\nPenalty on IND-34-K.Gushiken, Illegal Shift, offsetting, enforced at IND 29 - No Play.\r\nPenalty on TEN-8-K.Osborn, Invalid Fair Catch Signal, offsetting.",
         "playEndTime": "2026-12-20T19:01:42.833Z",
         "playIsEndOfQuarter": false,
         "playIsGoalToGo": false,
@@ -11155,8 +11155,8 @@
         "nextPlayIsGoalToGo": false,
         "prePlayByPlay": "TEN  1-10  TEN 47",
         "playDeleted": false,
-        "playDescription": "(10:50) (No Huddle, Shotgun) C.Ward pass incomplete short left to C.Ridley.\r\nPenalty on TEN, Ineligible Downfield Pass, declined.",
-        "playDescriptionWithJerseyNumbers": "(10:50) (No Huddle, Shotgun) 1-C.Ward pass incomplete short left to 0-C.Ridley.\r\nPenalty on TEN, Ineligible Downfield Pass, declined.",
+        "playDescription": "(10:50) (No Huddle, Shotgun) C.Ward pass incomplete short left to C.Ridley.\r\nPenalty on TEN-D.Moore, Ineligible Downfield Pass, declined.",
+        "playDescriptionWithJerseyNumbers": "(10:50) (No Huddle, Shotgun) 1-C.Ward pass incomplete short left to 0-C.Ridley.\r\nPenalty on TEN-75-D.Moore, Ineligible Downfield Pass, declined.",
         "playEndTime": "2026-12-20T20:37:38.160Z",
         "playIsEndOfQuarter": false,
         "playIsGoalToGo": false,

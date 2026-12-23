@@ -10,7 +10,7 @@
     "currentLogo": "https://static.www.nfl.com/{formatInstructions}/league/api/clubs/logos/DEN",
     "fullName": "Denver Broncos"
   },
-  "category": null,
+  "category": "SNF",
   "hideCategory": false,
   "date": "2027-01-04",
   "time": "2027-01-04T01:20:00Z",
@@ -118,7 +118,7 @@
     }
   ],
   "extensions": [],
-  "version": 12,
+  "version": 13,
   "summary": null,
   "driveChart": null,
   "replays": null,

@@ -115,7 +115,7 @@
   "version": 8,
   "summary": {
     "gameId": "ac414151-4feb-11f1-abca-2c54536568a9",
-    "offset": 418,
+    "offset": 421,
     "attendance": 69879,
     "clock": "00:04",
     "distance": 11,
@@ -163,7 +163,7 @@
   },
   "driveChart": {
     "gameId": "ac414151-4feb-11f1-abca-2c54536568a9",
-    "offset": 418,
+    "offset": 421,
     "drives": [
       {
         "sequence": 1,
@@ -1900,16 +1900,16 @@
         "playId": 463,
         "clockTime": "06:47",
         "down": 2,
-        "driveNetYards": 30,
-        "drivePlayCount": 5,
+        "driveNetYards": 38,
+        "drivePlayCount": 8,
         "driveSequence": 2,
-        "driveTimeOfPossession": "2:38",
+        "driveTimeOfPossession": "4:50",
         "nextPlayType": "PLAY_FROM_SCRIMMAGE",
         "nextPlayIsGoalToGo": false,
         "prePlayByPlay": "SEA  2-10  50",
         "playDeleted": false,
-        "playDescription": "(6:47) (Shotgun) S.Darnold pass short middle to A.Barner to PHI 35 for 15 yards (J.Trotter).",
-        "playDescriptionWithJerseyNumbers": "(6:47) (Shotgun) 14-S.Darnold pass short middle to 88-A.Barner to PHI 35 for 15 yards (54-J.Trotter).",
+        "playDescription": "(6:47) (Shotgun) S.Darnold pass short middle to A.Barner to PHI 35 for 15 yards (J.Trotter; J.Jones).",
+        "playDescriptionWithJerseyNumbers": "(6:47) (Shotgun) 14-S.Darnold pass short middle to 88-A.Barner to PHI 35 for 15 yards (54-J.Trotter; 31-J.Jones).",
         "playEndTime": "2026-12-19T22:16:26.373Z",
         "playIsEndOfQuarter": false,
         "playIsGoalToGo": false,
@@ -1986,12 +1986,22 @@
             "yards": 2
           },
           {
-            "playStatId": "10330060-3870-4630-0790-007d56fa24b1",
+            "playStatId": "10330060-3870-4630-0820-007ffc7e4492",
             "gsisPlayerId": "00-0039826",
             "gsisPlayerName": "J.Trotter",
             "gsisPlayerJerseyNumber": "54",
             "personId": "32005452-4f49-8404-fca0-14fc270b6c67",
-            "statType": 79,
+            "statType": 82,
+            "teamId": "10403700-b939-3cbd-3d16-24d4d6742fa2",
+            "yards": null
+          },
+          {
+            "playStatId": "10330060-3870-4630-0820-0084c197a375",
+            "gsisPlayerId": "00-0032580",
+            "gsisPlayerName": "J.Jones",
+            "gsisPlayerJerseyNumber": "31",
+            "personId": "32004a4f-4e49-5280-4eed-171301d538b0",
+            "statType": 82,
             "teamId": "10403700-b939-3cbd-3d16-24d4d6742fa2",
             "yards": null
           }
@@ -5834,7 +5844,7 @@
       },
       {
         "playId": 1754,
-        "clockTime": "00:04",
+        "clockTime": "00:05",
         "down": 3,
         "driveNetYards": -5,
         "drivePlayCount": 4,
@@ -5844,8 +5854,8 @@
         "nextPlayIsGoalToGo": false,
         "prePlayByPlay": "PHI  3-10  PHI 46",
         "playDeleted": false,
-        "playDescription": "(:04) (Shotgun) J.Milton sacked at PHI 30 for -16 yards (U.Nwosu).",
-        "playDescriptionWithJerseyNumbers": "(:04) (Shotgun) 14-J.Milton sacked at PHI 30 for -16 yards (7-U.Nwosu).",
+        "playDescription": "(:05) (Shotgun) J.Milton sacked at PHI 30 for -16 yards (U.Nwosu).",
+        "playDescriptionWithJerseyNumbers": "(:05) (Shotgun) 14-J.Milton sacked at PHI 30 for -16 yards (7-U.Nwosu).",
         "playEndTime": "2026-12-19T23:11:21.913Z",
         "playIsEndOfQuarter": false,
         "playIsGoalToGo": false,

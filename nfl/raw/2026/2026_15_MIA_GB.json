@@ -100,7 +100,7 @@
   "version": 7,
   "summary": {
     "gameId": "ac604a6e-4feb-11f1-abca-2c54536568a9",
-    "offset": 415,
+    "offset": 417,
     "attendance": 77230,
     "clock": "00:36",
     "distance": 10,
@@ -148,7 +148,7 @@
   },
   "driveChart": {
     "gameId": "ac604a6e-4feb-11f1-abca-2c54536568a9",
-    "offset": 415,
+    "offset": 417,
     "drives": [
       {
         "sequence": 1,
@@ -4082,8 +4082,8 @@
         "nextPlayIsGoalToGo": false,
         "prePlayByPlay": "MIA  3-9  MIA 36",
         "playDeleted": false,
-        "playDescription": "(10:14) (Shotgun) M.Willis pass deep right to C.Douglas to GB 38 for 26 yards (K.Nixon).",
-        "playDescriptionWithJerseyNumbers": "(10:14) (Shotgun) 2-M.Willis pass deep right to 7-C.Douglas to GB 38 for 26 yards (25-K.Nixon).",
+        "playDescription": "(10:14) (No Huddle, Shotgun) M.Willis pass deep right to C.Douglas to GB 38 for 26 yards (K.Nixon).",
+        "playDescriptionWithJerseyNumbers": "(10:14) (No Huddle, Shotgun) 2-M.Willis pass deep right to 7-C.Douglas to GB 38 for 26 yards (25-K.Nixon).",
         "playEndTime": "2026-12-20T18:49:43Z",
         "playIsEndOfQuarter": false,
         "playIsGoalToGo": false,
