@@ -331131,7 +331131,7 @@
 "yahoo_team_id": "nfl.t.21",
 "yahoo_player_id": "nfl.p.41464",
 "yahoo_player_name": "Carson Steele",
-"yahoo_jersey": null,
+"yahoo_jersey": "36",
 "match_method": "exact_name",
 "match_confidence": 1.0
 },
