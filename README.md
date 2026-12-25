@@ -1,88 +1,156 @@
-# nfl-raw
+# **nfl-raw** <a href='https://py.sportsdataverse.org'><img alt="sportsdataverse-py logo" src='https://raw.githubusercontent.com/sportsdataverse/sportsdataverse-py/main/docs/static/img/sdv-py-logo.png' align="right" width="20%" min-width="100px"/></a>
 
-Committed per-game raw library of NFL Shield-API (`api.nfl.com`) game-detail
-JSON, 1999–2026 (28 seasons, 7,598 games).
+**Raw NFL game JSON from api.nfl.com and ESPN, one file per game, 1999 to the current season.**
 
-This repo is a **pure scraper**. Its sibling [`nfl-data`](https://github.com/sportsdataverse/nfl-data)
-owns all reshaping, modeling and publishing — modeling was removed here in the
-SP3 decommission.
+<!-- badges: start -->
+
+[![scrape](https://img.shields.io/github/actions/workflow/status/sportsdataverse/nfl-raw/scrape_nfl_raw.yml?branch=main&label=scrape&logo=github&style=for-the-badge)](https://github.com/sportsdataverse/nfl-raw/actions/workflows/scrape_nfl_raw.yml?query=branch%3Amain)
+[![tests](https://img.shields.io/github/actions/workflow/status/sportsdataverse/nfl-raw/tests.yml?branch=main&label=tests&logo=github&style=for-the-badge)](https://github.com/sportsdataverse/nfl-raw/actions/workflows/tests.yml?query=branch%3Amain)
+[![orphan scripts](https://img.shields.io/github/actions/workflow/status/sportsdataverse/nfl-raw/orphan_scripts.yml?branch=main&label=orphan%20scripts&logo=github&style=for-the-badge)](https://github.com/sportsdataverse/nfl-raw/actions/workflows/orphan_scripts.yml?query=branch%3Amain)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-blue.svg?style=for-the-badge)](https://github.com/sportsdataverse/nfl-raw/blob/main/LICENSE)
+[![Contributors](https://img.shields.io/github/contributors/sportsdataverse/nfl-raw?style=for-the-badge)](https://github.com/sportsdataverse/nfl-raw/graphs/contributors)
+[![GitHub stars](https://img.shields.io/github/stars/sportsdataverse/nfl-raw?logo=github&style=for-the-badge)](https://github.com/sportsdataverse/nfl-raw)
+[![X Follow](https://img.shields.io/twitter/follow/SportsDataverse?color=blue&label=%40SportsDataverse&logo=x&style=for-the-badge)](https://x.com/SportsDataverse)
+
+<!-- badges: end -->
+
+This repository only saves what the two sources answer. Reshaping, modeling and publishing happen in
+[`nfl-data`](https://github.com/sportsdataverse/nfl-data), and the finished tables are
+[release files](https://github.com/sportsdataverse/sportsdataverse-data/releases). To load data, start there or
+with [`sportsdataverse-py`](https://py.sportsdataverse.org).
+
+It is an unofficial copy. Neither source documents its API, and both can change without notice.
+
+## **Pipeline diagram**
 
 ```mermaid
-  graph LR;
-    A[api.nfl.com Shield]-->B[nfl-raw];
-    B-->C[nfl-data];
-    C-->D1[nfl_model_pbp];
-    C-->D2[nfl_model_artifacts];
-    C-->D3[nfl_4th_down_models];
-    C-->D4[nfl_espn_qbr];
-    C-->D5[nfl_ratings_weekly];
-    C-->D6[nfl_rosters];
-    C-->D7[nfl_players];
-    C-->D8[nfl_player_stats];
-    C-->D9[nfl_team_stats];
+flowchart LR
+  A[api.nfl.com<br/>weekly game details] -->|nfl_raw_01 to 03| B[nfl-raw<br/>nfl/raw and nfl/box_scores]
+  E[ESPN<br/>summaries and plays] -->|nfl_espn_01| F[nfl-raw<br/>nfl/espn]
+  B --> X[nfl/espn/crosswalk]
+  F -->|nfl_espn_02| X
+  B -->|raw.githubusercontent.com| D[nfl-data]
+  F --> D
+  D -->|release upload| R[sportsdataverse-data releases]
 ```
 
-## nflverse workflow diagram
+The api.nfl.com capture has two steps. The first saves whole weeks to a local cache, `data/raw/`, which git ignores.
+The second splits each week into one file per game under `nfl/raw/`, and those are the files committed here.
 
-```mermaid
-flowchart TB;
-    subgraph A[nfl-raw];
-        direction TB;
-        A1[nfl_raw_01_scrape.py driver]-->A2[raw_fetcher.build_raw_library];
-        A2-->A3[weekly cache season/TYPE/wkNN.json];
-        A3-->A4[raw_fetcher.extract_library_to_games];
-        A4-->A5[nfl/raw/season/nflverse_game_id.json];
-        A6[nfl_raw_02_extract.py offline re-extract]-.->A4;
-    end;
+## **What it produces**
 
-    subgraph B[nfl-data];
-        direction TB;
-        B1[nfl_data_ingest]-->B2[native_pbp];
-        B2-->B3[model_training];
-        B3-->B4[nfl_model_publish];
-    end;
+| Stage | What it saves | Path | Seasons saved |
+|---|---|---|---|
+| `nfl_raw_01_scrape.py` | Game summary and drive chart for each game from api.nfl.com | `nfl/raw/{season}/{game_id}.json` | 1999 to 2026 |
+| `nfl_raw_02_extract.py` | The same game files, split again from the local weekly cache with no requests | `nfl/raw/{season}/{game_id}.json` | 1999 to 2026 |
+| `nfl_raw_03_box_scores.py` | Team and player box scores for finished games from api.nfl.com | `nfl/box_scores/{season}/{game_id}.json` | 1999 to 2026 |
+| `nfl_espn_01_summary_scrape.py` | ESPN's game summary, and its play list with the players in each play | `nfl/espn/raw/{season}/{event_id}.json.gz`, `nfl/espn/plays/{season}/{event_id}.json.gz` | 1999 to 2026 |
+| `nfl_espn_02_crosswalk.py` | Matches ESPN games and teams to the api.nfl.com ones | `nfl/espn/crosswalk/games.json`, `teams.json` | 1999 to 2026 |
+| `nfl_espn_03_alt_players.py` | Matches ESPN players to CBS, Fox and Yahoo player ids | `nfl/espn/crosswalk/players_{provider}.json` | See the file |
 
-    subgraph C[sportsdataverse Releases];
-        direction TB;
-        C1[nfl_model_pbp];
-        C2[nfl_model_artifacts];
-        C3[nfl_4th_down_models];
-        C4[nfl_espn_qbr];
-        C5[nfl_ratings_weekly];
-        C6[nfl_rosters];
-        C7[nfl_players];
-        C8[nfl_player_stats];
-        C9[nfl_team_stats];
-    end;
+- `game_id` is the nflverse one, `{season}_{week:02d}_{away}_{home}`: `2024_01_BAL_KC`. Preseason files, saved from
+  2026 on, read `2026_PRE3_WAS_BAL`.
+- Postseason weeks carry on from the regular season: 19 to 22 from 2021 on, 18 to 21 before that.
+- Relocated teams keep the code of the time: the Rams are `STL` before 2016.
+- Seasons are the starting year: 2025 is the 2025-26 season, with its January and February games.
 
-    A-->B;
-    B-->C;
+## **Usage**
+
+### **Read a game without cloning**
+
+The tree is several gigabytes, so fetch the files you need instead of cloning it:
+
+```python
+import requests
+
+url = (
+    "https://raw.githubusercontent.com/sportsdataverse/nfl-raw/main/"
+    "nfl/raw/2024/2024_01_BAL_KC.json"
+)
+game = requests.get(url, timeout=30).json()
 ```
 
-## Repository layout
+ESPN files are gzipped:
+
+```python
+import gzip
+import json
+
+import requests
+
+url = (
+    "https://raw.githubusercontent.com/sportsdataverse/nfl-raw/main/"
+    "nfl/espn/raw/2002/220905019.json.gz"
+)
+summary = json.loads(gzip.decompress(requests.get(url, timeout=30).content))
+```
+
+### **Run the capture**
+
+```sh
+uv sync                                          # once
+bash scripts/daily_nfl_scraper.sh                # current season, both sources
+bash scripts/daily_nfl_scraper.sh -s 2025 -e 2025 -t "REG POST"
+bash scripts/espn_nfl_backfill.sh -s 1999 -e 2024  # past ESPN seasons, newest first, skipping saved games
+```
+
+`daily_nfl_scraper.sh` commits and **pushes**. `espn_nfl_backfill.sh` commits each season and leaves the push to you;
+without `-e` it starts from the current season.
+To run one stage without touching git, leave out `--commit`:
+
+```sh
+.venv/bin/python python/nfl_raw_01_scrape.py -s 2024 -e 2024
+.venv/bin/python python/nfl_raw_03_box_scores.py -s 2024 -e 2024
+.venv/bin/python python/nfl_espn_01_summary_scrape.py -s 2024 -e 2024
+```
+
+| Setting | Default | What it does |
+|---|---|---|
+| `--delay` on `nfl_raw_01_scrape.py` | `2.0` | Seconds to rest between requests |
+| `NFL_BOX_SCORE_DELAY` | `0.5` | Seconds after each box score request |
+| `ESPN_RATE_SLEEP` | `0.25` | Seconds per ESPN request, for each worker |
+| `ESPN_RATE_RETRIES` | `3` | Tries per ESPN request |
+
+### **What is fetched again**
+
+- The daily run passes `--no-resume`. Without it, `nfl_raw_01_scrape.py` reuses the cached file of a week in
+  progress and misses results that came in since.
+- `--skip-existing` skips a whole season once its folder has files, even if some games are missing. Use it only for past
+  seasons that you have checked are complete, never for the current one.
+- Box scores and ESPN games that are already saved are skipped, except an ESPN game saved after kickoff but before it
+  was final, which is fetched again. `--rescrape` on `nfl_raw_03_box_scores.py`
+  fetches box scores again.
+
+## **Repository layout**
 
 <!-- BEGIN GENERATED: layout -->
 
 ```
 nfl-raw/
-├── data/   # committed datasets
-│   └── raw/
-├── dev/   # working notes, not part of the pipeline
 ├── docs/   # explainers, model reports and dataset docs
 ├── logs/   # per-run logs (gitignored where large)
-├── models/   # model artifacts, cards and the registry
 ├── nfl/
+│   ├── box_scores/
+│   ├── espn/
 │   └── raw/
-├── nfl_raw_pipeline.egg-info/
 ├── python/   # Python pipeline stages, numbered in build order
+│   ├── nfl_espn_scrape/
 │   ├── nfl_raw_scrape/
+│   ├── nfl_espn_01_summary_scrape.py
+│   ├── nfl_espn_02_crosswalk.py
+│   ├── nfl_espn_03_alt_players.py
 │   ├── nfl_raw_01_scrape.py
-│   └── nfl_raw_02_extract.py
+│   ├── nfl_raw_02_extract.py
+│   └── nfl_raw_03_box_scores.py
 ├── scripts/   # bash drivers (the daily/weekly entry points)
 │   ├── _venv.sh
-│   └── daily_nfl_scraper.sh
+│   ├── cron_alt_fill.sh
+│   ├── daily_nfl_scraper.sh
+│   └── espn_nfl_backfill.sh
 ├── tests/   # test suite
 │   ├── __init__.py
+│   ├── test_box_scores.py
+│   ├── test_espn_fetcher.py
 │   └── test_fetcher.py
 └── tools/   # repo-local helper scripts
     └── hooks/
@@ -90,121 +158,125 @@ nfl-raw/
 
 <!-- END GENERATED: layout -->
 
-**Two stages, not one.** `build_raw_library` writes a weekly cache at
-`{season}/{REG,POST}/wk{NN}.json`; `extract_library_to_games` then explodes that
-into the committed per-game files. `nfl_raw_02_extract.py` re-runs only the second
-stage, which is what you want after changing game-id or relocation logic.
+## **Reports & explainers**
 
-**ESPN feed (`nfl/espn/`).** The Shield files above cannot feed ESPN-shaped
-consumers (`sportsdataverse.nfl.NFLPlayProcess`, Game on Paper, the
-`espn_nfl_*` processed-game releases), so `python/nfl_espn_01_summary_scrape.py`
-captures ESPN's per-event game summary into `nfl/espn/raw/{season}/{event_id}.json.gz`
-and the core play participants into `nfl/espn/plays/{season}/{event_id}.json.gz`
-(2002 onward, regular season + postseason, one commit per season, resumable;
-`bash scripts/espn_nfl_backfill.sh`). `python/nfl_espn_02_crosswalk.py` ties the two
-libraries together in `nfl/espn/crosswalk/games.json` (ESPN event id <-> nflverse
-`game_id` / Shield game uuid) and `teams.json` (ESPN team id <-> Shield team uuid /
-nflverse code, with the seasons each pairing held). Read the gzipped payloads with
-`python.nfl_espn_scrape.espn_fetcher.read_json`. The daily driver
-(`scripts/daily_nfl_scraper.sh`, Aug-Feb) refreshes both feeds for the current
-season, preseason through the Super Bowl; a captured ESPN game is skipped once its
-summary is final and re-captured while it is in progress.
-
-Filenames are **nflverse `game_id`s** — `{season}_{week:02d}_{away}_{home}`, e.g.
-`1999_01_ARI_PHI.json` — produced by `raw_fetcher.nflverse_game_id()`. Two details
-a consumer must not re-derive naively: postseason weeks continue past the regular
-season (19-22 for 2021+, 18-21 for 1999-2020), and team abbreviations carry
-season-aware relocation fixups (`LA` -> `STL` for the pre-2016 Rams). Resolve ids
-from the schedule or that helper rather than formatting them by hand.
-
-## How consumers should read this repo
-
-**Fetch individual game JSON over HTTP. Do not clone or check this repo out on
-CI.** The raw tree is ~3 GB of JSON today and grows every week; a runner that clones it is a
-timeout waiting to happen.
-
-```text
-https://raw.githubusercontent.com/sportsdataverse/nfl-raw/main/nfl/raw/{season}/{nflverse_game_id}.json
-```
-
-Use a read-through cache keyed by filename so re-runs refetch nothing, validate
-cached JSON before trusting it (a half-written entry from an interrupted run is
-otherwise indistinguishable from a good one), and fail soft per game so one
-missing file never aborts a season.
-`cfbfastR-cfb-data`'s `cfb_data_ingest/fetch.py::fetch_final` is the reference
-implementation of that shape.
-
-## Setup
-
-```sh
-uv sync                # creates .venv, installs deps + dev group
-uv run pytest          # tests/test_fetcher.py — monkeypatched, offline
-```
-
-Depends on [`sportsdataverse`](https://github.com/sportsdataverse/sportsdataverse-py)
-(`sdv-py`, the `.nfl` submodule) for the authenticated Shield wrappers.
-
-## Reports & explainers
+- [docs/model-reporting.md](docs/model-reporting.md): how the models were reported while they were trained here. Training
+  has since moved to `nfl-data`.
+- [docs/raw-to-data-migration-playbook.md](docs/raw-to-data-migration-playbook.md): the plan that move followed.
 
 <!-- BEGIN GENERATED: reports -->
 
 | Report | What it is | Last updated |
 |---|---|---|
-| [NFL Track 6 — model reporting, figures & metrics](docs/model-reporting.md) | explainer | 2026-06-16 |
-| [`-raw` → `-data` Migration Playbook (CFB reference → NFL target)](docs/raw-to-data-migration-playbook.md) | explainer | 2026-06-17 |
+| _none yet_ | — | — |
 
 <!-- END GENERATED: reports -->
 
-## Automation & status
+## **Automation & status**
 
-The daily scrape runs on `scrape_nfl_raw.yml` (in-season cron); `nfl-data`
-drives its own build cadence. This repo publishes **no releases of its own** (the raw library is the committed tree); the release tags below are
-produced by `nfl-data` on `sportsdataverse-data`.
+`scrape_nfl_raw.yml` runs `scripts/daily_nfl_scraper.sh` every day from August to February at 11:45 UTC for the
+current season, and by hand for any range. The releases below are some of those built from these files by `nfl-data`.
 
 <!-- BEGIN GENERATED: status -->
 
 | workflow | schedule | last run |
 |---|---|---|
-| [![scrape_nfl_raw.yml](https://github.com/sportsdataverse/nfl-raw/actions/workflows/scrape_nfl_raw.yml/badge.svg)](https://github.com/sportsdataverse/nfl-raw/actions/workflows/scrape_nfl_raw.yml) | daily 11:45 UTC in Aug; daily 11:45 UTC in Sep-Dec; daily 11:45 UTC in Jan-Feb | 2026-08-31 |
-| [![tests.yml](https://github.com/sportsdataverse/nfl-raw/actions/workflows/tests.yml/badge.svg)](https://github.com/sportsdataverse/nfl-raw/actions/workflows/tests.yml) | on push / PR / dispatch | never run |
+| [![orphan_scripts.yml](https://github.com/sportsdataverse/nfl-raw/actions/workflows/orphan_scripts.yml/badge.svg)](https://github.com/sportsdataverse/nfl-raw/actions/workflows/orphan_scripts.yml) | on push / PR / dispatch | 2026-12-11 |
+| [![scrape_nfl_raw.yml](https://github.com/sportsdataverse/nfl-raw/actions/workflows/scrape_nfl_raw.yml/badge.svg)](https://github.com/sportsdataverse/nfl-raw/actions/workflows/scrape_nfl_raw.yml) | daily 11:45 UTC in Aug; daily 11:45 UTC in Sep-Dec; daily 11:45 UTC in Jan-Feb | 2026-12-24 |
+| [![tests.yml](https://github.com/sportsdataverse/nfl-raw/actions/workflows/tests.yml/badge.svg)](https://github.com/sportsdataverse/nfl-raw/actions/workflows/tests.yml) | on push / PR / dispatch | 2026-12-22 |
 
 | release tag | assets | size | last publish |
 |---|---:|---:|---|
-| [`nfl_model_pbp`](https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nfl_model_pbp) | 27 | 168.7 MB | 2026-06-30 |
-| [`nfl_model_artifacts`](https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nfl_model_artifacts) | 11 | 50.8 MB | 2026-06-24 |
-| [`nfl_4th_down_models`](https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nfl_4th_down_models) | 2 | 66.9 MB | 2026-06-24 |
-| [`nfl_espn_qbr`](https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nfl_espn_qbr) | 2 | 0.4 MB | 2026-06-23 |
-| [`nfl_ratings_weekly`](https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nfl_ratings_weekly) | 27 | 0.8 MB | 2026-08-07 |
-| [`nfl_rosters`](https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nfl_rosters) | 24 | 5.1 MB | 2026-07-12 |
-| [`nfl_players`](https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nfl_players) | 1 | 0.4 MB | 2026-06-18 |
-| [`nfl_player_stats`](https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nfl_player_stats) | 1 | 4.2 MB | 2026-06-23 |
-| [`nfl_team_stats`](https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nfl_team_stats) | 1 | 0.9 MB | 2026-06-23 |
+| [`nfl_model_pbp`](https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nfl_model_pbp) | 173 | 2,619.5 MB | 2026-12-24 |
+| [`nfl_ratings_weekly`](https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/nfl_ratings_weekly) | 32 | 1.3 MB | 2026-12-22 |
+| [`espn_nfl_pbp`](https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/espn_nfl_pbp) | 26 | 417.0 MB | 2026-12-24 |
 
 <!-- END GENERATED: status -->
 
-## Related repositories
+## **Consumers**
 
-- [nfl-data](https://github.com/sportsdataverse/nfl-data) — reshaping, modeling, publishing (source: this repo)
-- [nflfastR](https://github.com/nflverse/nflfastR) — the R lineage this pipeline parallels
-- [sportsdataverse-py](https://github.com/sportsdataverse/sportsdataverse-py) — the `nfl` submodule and Shield wrappers
+[`nfl-data`](https://github.com/sportsdataverse/nfl-data) reads this tree and publishes the releases.
 
-Part of the [SportsDataverse](https://sportsdataverse.org/).
+Related repositories:
 
-## Consumers
+- [nfl-data (builds, models and publishes)](https://github.com/sportsdataverse/nfl-data)
+- [nfl-ngs-raw (raw Next Gen Stats files)](https://github.com/sportsdataverse/nfl-ngs-raw)
+- [sportsdataverse-data (holds the release files)](https://github.com/sportsdataverse/sportsdataverse-data)
+- [sportsdataverse-py (Python package that loads them)](https://github.com/sportsdataverse/sportsdataverse-py)
 
-The packages that read what this repo produces:
+## **Stage inventory**
 
-- **Python:** [`sportsdataverse.nfl (native pbp reconstruction)`](https://github.com/sportsdataverse/sportsdataverse-py) — docs at <https://py.sportsdataverse.org>
-- consumed by [nfl-data](https://github.com/sportsdataverse/nfl-data) over HTTP
-
-## Stage inventory
-
-Every numbered pipeline stage in `python/` (auto-listed; run subsets with the `scripts/*.sh` drivers by number or name):
+Every numbered stage in `python/`:
 
 - `python/nfl_raw_01_scrape.py`
 - `python/nfl_raw_02_extract.py`
+- `python/nfl_raw_03_box_scores.py`
+- `python/nfl_espn_01_summary_scrape.py`
+- `python/nfl_espn_02_crosswalk.py`
+- `python/nfl_espn_03_alt_players.py`
 
-## License
+## **Maintainer setup**
+
+```sh
+uv sync --dev
+uv run pytest -q                 # offline
+uv run ruff check python tests
+(for f in scripts/*.sh; do bash -n "$f" || exit 1; done)
+```
+
+- `nfl_espn_03_alt_players.py` works from parsed provider files that are not in this repository, so it runs only
+  on the maintainers' server.
+- The capture code for api.nfl.com comes from `sportsdataverse-py`. Fix a change in the API there.
+
+## **The SportsDataverse**
+
+`nfl-raw` is part of the [SportsDataverse](https://sportsdataverse.org/), a set of
+open-source packages for sports data. It holds the raw game files behind the `nfl_*` and `espn_nfl_*` releases.
+
+| Package | Sport / Scope |
+|---|---|
+| [**cfbfastR**](https://cfbfastR.sportsdataverse.org/) | College football |
+| [**hoopR**](https://hoopR.sportsdataverse.org/) | Men's basketball (NBA and NCAA) |
+| [**wehoop**](https://wehoop.sportsdataverse.org/) | Women's basketball (WNBA and NCAA) |
+| [**fastRhockey**](https://fastRhockey.sportsdataverse.org/) | Hockey (NHL and PWHL) |
+| [**baseballr**](https://billpetti.github.io/baseballr/) | Baseball (MLB, MiLB, NCAA) |
+| [**softballR**](https://github.com/sportsdataverse/softballR) | College softball |
+| [**oddsapiR**](https://oddsapiR.sportsdataverse.org/) | Sports betting odds |
+| [**recruitR**](https://recruitR.sportsdataverse.org/) | College football recruiting |
+| [**usfootballR**](https://usfootballR.sportsdataverse.org/) | US soccer |
+| [**cfbseedR**](https://cfbseedR.sportsdataverse.org/) · [**cfb4th**](https://cfb4th.sportsdataverse.org/) | CFB playoff simulation · fourth-down decisions |
+| [**cfbplotR**](https://cfbplotR.sportsdataverse.org/) · [**sdvplotR**](https://sdvplotR.sportsdataverse.org/) · [**sportyR**](https://sportyR.sportsdataverse.org/) | Logos, colors, tables · playing surfaces |
+| [**sportsdataverse-R**](https://r.sportsdataverse.org/) | Umbrella R metapackage |
+| [**sportsdataverse-py**](https://py.sportsdataverse.org/) · [**sportsdataverse.js**](https://js.sportsdataverse.org/) | Python and Node.js |
+
+See the full ecosystem at [sportsdataverse.org](https://sportsdataverse.org/).
+
+## **Follow the [SportsDataverse](https://x.com/SportsDataverse) on X and star this repo**
+
+[![X Follow](https://img.shields.io/twitter/follow/SportsDataverse?color=blue&label=%40SportsDataverse&logo=x&style=for-the-badge)](https://x.com/SportsDataverse)
+
+[![GitHub stars](https://img.shields.io/github/stars/sportsdataverse/nfl-raw.svg?color=eee&logo=github&style=for-the-badge&label=Star%20nfl--raw&maxAge=2592000)](https://github.com/sportsdataverse/nfl-raw)
+
+## **Our Authors**
+
+- [Saiem Gilani](https://x.com/saiemgilani)
+  <a href="https://x.com/saiemgilani" target="blank"><img src="https://img.shields.io/twitter/follow/saiemgilani?color=blue&label=%40saiemgilani&logo=x&style=for-the-badge" alt="@saiemgilani" /></a>
+  <a href="https://github.com/saiemgilani" target="blank"><img src="https://img.shields.io/github/followers/saiemgilani?color=eee&logo=Github&style=for-the-badge" alt="@saiemgilani" /></a>
+
+## **Citations**
+
+To cite this data in publications, please use:
+
+```bibtex
+@misc{nfl_raw,
+  author = {Gilani, Saiem},
+  title = {nfl-raw: raw NFL game JSON for the SportsDataverse},
+  url = {https://github.com/sportsdataverse/nfl-raw},
+  year = {2026}
+}
+```
+
+## **License**
 
 The data in this repository and its releases is licensed under the [Creative Commons Attribution 4.0 International license (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/); see [LICENSE](LICENSE). You may share and adapt SportsDataverse's part of it for any purpose, including commercially, as long as you give credit. Suggested credit: "Data: SportsDataverse (sportsdataverse.org), CC BY 4.0."
 
