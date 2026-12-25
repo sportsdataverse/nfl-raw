@@ -91,10 +91,11 @@ summary = json.loads(gzip.decompress(requests.get(url, timeout=30).content))
 uv sync                                          # once
 bash scripts/daily_nfl_scraper.sh                # current season, both sources
 bash scripts/daily_nfl_scraper.sh -s 2025 -e 2025 -t "REG POST"
-bash scripts/espn_nfl_backfill.sh -s 1999        # past ESPN seasons, skipping games already saved
+bash scripts/espn_nfl_backfill.sh -s 1999 -e 2024  # past ESPN seasons, newest first, skipping saved games
 ```
 
-`daily_nfl_scraper.sh` commits and **pushes**. `espn_nfl_backfill.sh` commits each season and leaves the push to you.
+`daily_nfl_scraper.sh` commits and **pushes**. `espn_nfl_backfill.sh` commits each season and leaves the push to you;
+without `-e` it starts from the current season.
 To run one stage without touching git, leave out `--commit`:
 
 ```sh
@@ -114,9 +115,10 @@ To run one stage without touching git, leave out `--commit`:
 
 - The daily run passes `--no-resume`. Without it, `nfl_raw_01_scrape.py` reuses the cached file of a week in
   progress and misses results that came in since.
-- `--skip-existing` skips a whole season once its folder has files. Use it for a long run over past seasons, never for the
-  current one.
-- Box scores and ESPN games that are already saved are skipped. `--rescrape` on `nfl_raw_03_box_scores.py`
+- `--skip-existing` skips a whole season once its folder has files, even if some games are missing. Use it only for past
+  seasons that you have checked are complete, never for the current one.
+- Box scores and ESPN games that are already saved are skipped, except an ESPN game saved after kickoff but before it
+  was final, which is fetched again. `--rescrape` on `nfl_raw_03_box_scores.py`
   fetches box scores again.
 
 ## **Repository layout**
@@ -157,6 +159,10 @@ nfl-raw/
 <!-- END GENERATED: layout -->
 
 ## **Reports & explainers**
+
+- [docs/model-reporting.md](docs/model-reporting.md): how the models were reported while they were trained here. Training
+  has since moved to `nfl-data`.
+- [docs/raw-to-data-migration-playbook.md](docs/raw-to-data-migration-playbook.md): the plan that move followed.
 
 <!-- BEGIN GENERATED: reports -->
 
@@ -215,7 +221,7 @@ Every numbered stage in `python/`:
 uv sync --dev
 uv run pytest -q                 # offline
 uv run ruff check python tests
-bash -n scripts/*.sh
+(for f in scripts/*.sh; do bash -n "$f" || exit 1; done)
 ```
 
 - `nfl_espn_03_alt_players.py` works from parsed provider files that are not in this repository, so it runs only
