@@ -194339,6 +194339,19 @@
 {
 "season": 2026,
 "espn_team_id": "2",
+"espn_athlete_id": "3051324",
+"espn_full_name": "Dion Dawkins",
+"espn_jersey": "73",
+"fox_team_id": "1",
+"fox_player_id": "13159",
+"fox_player_name": "Dion Dawkins",
+"fox_jersey": null,
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "2",
 "espn_athlete_id": "4568624",
 "espn_full_name": "Dorian Williams",
 "espn_jersey": "42",
@@ -194657,6 +194670,19 @@
 "fox_team_id": "1",
 "fox_player_id": "21584",
 "fox_player_name": "Mike Danna",
+"fox_jersey": null,
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "2",
+"espn_athlete_id": "4241468",
+"espn_full_name": "Phidarian Mathis",
+"espn_jersey": "72",
+"fox_team_id": "1",
+"fox_player_id": "22787",
+"fox_player_name": "Phidarian Mathis",
 "fox_jersey": null,
 "match_method": "exact_name",
 "match_confidence": 1.0
@@ -195359,6 +195385,19 @@
 "fox_team_id": "20",
 "fox_player_id": "22788",
 "fox_player_name": "Kyler Gordon",
+"fox_jersey": null,
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "3",
+"espn_athlete_id": "4686907",
+"espn_full_name": "Logan Jones",
+"espn_jersey": "54",
+"fox_team_id": "20",
+"fox_player_id": "329408",
+"fox_player_name": "Logan Jones",
 "fox_jersey": null,
 "match_method": "exact_name",
 "match_confidence": 1.0
@@ -198213,6 +198252,19 @@
 {
 "season": 2026,
 "espn_team_id": "7",
+"espn_athlete_id": "4912190",
+"espn_full_name": "Red Murdock",
+"espn_jersey": "50",
+"fox_team_id": "10",
+"fox_player_id": "329591",
+"fox_player_name": "Red Murdock",
+"fox_jersey": null,
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "7",
 "espn_athlete_id": "4382401",
 "espn_full_name": "Riley Moss",
 "espn_jersey": "21",
@@ -199753,6 +199805,19 @@
 "fox_team_id": "22",
 "fox_player_id": "8290",
 "fox_player_name": "Tyrod Taylor",
+"fox_jersey": null,
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "9",
+"espn_athlete_id": "4429136",
+"espn_full_name": "Warren Brinson",
+"espn_jersey": "91",
+"fox_team_id": "22",
+"fox_player_id": "328760",
+"fox_player_name": "Warren Brinson",
 "fox_jersey": null,
 "match_method": "exact_name",
 "match_confidence": 1.0
@@ -212090,6 +212155,19 @@
 "fox_team_id": "14",
 "fox_player_id": "328147",
 "fox_player_name": "Jimmy Ciarlo",
+"fox_jersey": null,
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "26",
+"espn_athlete_id": "3116385",
+"espn_full_name": "Joe Mixon",
+"espn_jersey": "25",
+"fox_team_id": "14",
+"fox_player_id": "13142",
+"fox_player_name": "Joe Mixon",
 "fox_jersey": null,
 "match_method": "exact_name",
 "match_confidence": 1.0

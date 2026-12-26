@@ -317319,6 +317319,19 @@
 {
 "season": 2026,
 "espn_team_id": "2",
+"espn_athlete_id": "3051324",
+"espn_full_name": "Dion Dawkins",
+"espn_jersey": "73",
+"yahoo_team_id": "nfl.t.2",
+"yahoo_player_id": "nfl.p.30176",
+"yahoo_player_name": "Dion Dawkins",
+"yahoo_jersey": "73",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "2",
 "espn_athlete_id": "4568624",
 "espn_full_name": "Dorian Williams",
 "espn_jersey": "42",
@@ -317651,6 +317664,19 @@
 "yahoo_player_id": "nfl.p.40085",
 "yahoo_player_name": "O'Cyrus Torrence",
 "yahoo_jersey": "64",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "2",
+"espn_athlete_id": "4241468",
+"espn_full_name": "Phidarian Mathis",
+"espn_jersey": "72",
+"yahoo_team_id": "nfl.t.2",
+"yahoo_player_id": "nfl.p.34002",
+"yahoo_player_name": "Phidarian Mathis",
+"yahoo_jersey": "72",
 "match_method": "exact_name",
 "match_confidence": 1.0
 },
@@ -318366,6 +318392,19 @@
 "yahoo_player_id": "nfl.p.33994",
 "yahoo_player_name": "Kyler Gordon",
 "yahoo_jersey": "6",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "3",
+"espn_athlete_id": "4686907",
+"espn_full_name": "Logan Jones",
+"espn_jersey": "54",
+"yahoo_team_id": "nfl.t.3",
+"yahoo_player_id": "nfl.p.42679",
+"yahoo_player_name": "Logan Jones",
+"yahoo_jersey": "54",
 "match_method": "exact_name",
 "match_confidence": 1.0
 },
@@ -321232,6 +321271,19 @@
 {
 "season": 2026,
 "espn_team_id": "7",
+"espn_athlete_id": "4912190",
+"espn_full_name": "Red Murdock",
+"espn_jersey": "50",
+"yahoo_team_id": "nfl.t.7",
+"yahoo_player_id": "nfl.p.42879",
+"yahoo_player_name": "Red Murdock",
+"yahoo_jersey": "50",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "7",
 "espn_athlete_id": "4382401",
 "espn_full_name": "Riley Moss",
 "espn_jersey": "21",
@@ -322812,6 +322864,19 @@
 "yahoo_player_id": "nfl.p.24967",
 "yahoo_player_name": "Tyrod Taylor",
 "yahoo_jersey": "6",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "9",
+"espn_athlete_id": "4429136",
+"espn_full_name": "Warren Brinson",
+"espn_jersey": "91",
+"yahoo_team_id": "nfl.t.9",
+"yahoo_player_id": "nfl.p.41984",
+"yahoo_player_name": "Warren Brinson",
+"yahoo_jersey": "91",
 "match_method": "exact_name",
 "match_confidence": 1.0
 },
@@ -335305,6 +335370,19 @@
 "yahoo_player_id": "nfl.p.41355",
 "yahoo_player_name": "Jimmy Ciarlo",
 "yahoo_jersey": "46",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "26",
+"espn_athlete_id": "3116385",
+"espn_full_name": "Joe Mixon",
+"espn_jersey": "25",
+"yahoo_team_id": "nfl.t.26",
+"yahoo_player_id": "nfl.p.30161",
+"yahoo_player_name": "Joe Mixon",
+"yahoo_jersey": "25",
 "match_method": "exact_name",
 "match_confidence": 1.0
 },
