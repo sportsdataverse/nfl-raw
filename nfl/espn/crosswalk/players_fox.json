@@ -195769,6 +195769,19 @@
 {
 "season": 2026,
 "espn_team_id": "4",
+"espn_athlete_id": "4700712",
+"espn_full_name": "Cam Grandy",
+"espn_jersey": "85",
+"fox_team_id": "6",
+"fox_player_id": "328153",
+"fox_player_name": "Cam Grandy",
+"fox_jersey": null,
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "4",
 "espn_athlete_id": "4710752",
 "espn_full_name": "Cashius Howell",
 "espn_jersey": "55",
@@ -195938,6 +195951,19 @@
 {
 "season": 2026,
 "espn_team_id": "4",
+"espn_athlete_id": "4426457",
+"espn_full_name": "Isaiah Foskey",
+"espn_jersey": "51",
+"fox_team_id": "6",
+"fox_player_id": "326958",
+"fox_player_name": "Isaiah Foskey",
+"fox_jersey": null,
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "4",
 "espn_athlete_id": "4362628",
 "espn_full_name": "Ja'Marr Chase",
 "espn_jersey": "1",
@@ -196074,6 +196100,19 @@
 "fox_team_id": "6",
 "fox_player_id": "329047",
 "fox_player_name": "Ke'Shawn Williams",
+"fox_jersey": null,
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "4",
+"espn_athlete_id": "4429012",
+"espn_full_name": "Kendall Milton",
+"espn_jersey": "36",
+"fox_team_id": "6",
+"fox_player_id": "328187",
+"fox_player_name": "Kendall Milton",
 "fox_jersey": null,
 "match_method": "exact_name",
 "match_confidence": 1.0
@@ -200930,6 +200969,19 @@
 {
 "season": 2026,
 "espn_team_id": "11",
+"espn_athlete_id": "4892240",
+"espn_full_name": "Jalen Travis",
+"espn_jersey": "75",
+"fox_team_id": "2",
+"fox_player_id": "328661",
+"fox_player_name": "Jalen Travis",
+"fox_jersey": null,
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "11",
 "espn_athlete_id": "4566154",
 "espn_full_name": "Jaylahn Tuimoloau",
 "espn_jersey": "91",
@@ -201196,6 +201248,19 @@
 "fox_team_id": "2",
 "fox_player_id": "13517",
 "fox_player_name": "Rigoberto Sanchez",
+"fox_jersey": null,
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "11",
+"espn_athlete_id": "4683423",
+"espn_full_name": "Riley Leonard",
+"espn_jersey": "15",
+"fox_team_id": "2",
+"fox_player_id": "328736",
+"fox_player_name": "Riley Leonard",
 "fox_jersey": null,
 "match_method": "exact_name",
 "match_confidence": 1.0
@@ -204693,6 +204758,19 @@
 "fox_team_id": "23",
 "fox_player_id": "328010",
 "fox_player_name": "Jeshaun Jones",
+"fox_jersey": null,
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "16",
+"espn_athlete_id": "3115914",
+"espn_full_name": "Jihad Ward",
+"espn_jersey": "52",
+"fox_team_id": "23",
+"fox_player_id": "12257",
+"fox_player_name": "Jihad Ward",
 "fox_jersey": null,
 "match_method": "exact_name",
 "match_confidence": 1.0
@@ -213741,6 +213819,19 @@
 "fox_team_id": "19",
 "fox_player_id": "328915",
 "fox_player_name": "Ricky Barber",
+"fox_jersey": null,
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "28",
+"espn_athlete_id": "4243371",
+"espn_full_name": "Riley Patterson",
+"espn_jersey": "47",
+"fox_team_id": "19",
+"fox_player_id": "22521",
+"fox_player_name": "Riley Patterson",
 "fox_jersey": null,
 "match_method": "exact_name",
 "match_confidence": 1.0
