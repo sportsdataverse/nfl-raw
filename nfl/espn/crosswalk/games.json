@@ -150564,7 +150564,7 @@
 "season": 2026,
 "season_type": 2,
 "week": 16,
-"kickoff_utc": "2026-12-27T05:00Z",
+"kickoff_utc": "2026-12-27T18:00Z",
 "neutral_site": false,
 "status": "STATUS_SCHEDULED",
 "home_espn_team_id": "23",
@@ -150577,16 +150577,16 @@
 "shield_game_id": "ac9e330f-4feb-11f1-abca-2c54536568a9",
 "home_nflverse": "PIT",
 "away_nflverse": "CAR",
-"match": "date"
+"match": "time"
 },
 {
 "espn_event_id": 401873145,
 "season": 2026,
 "season_type": 2,
 "week": 16,
-"kickoff_utc": "2026-12-27T05:00Z",
+"kickoff_utc": "2026-12-26T21:30Z",
 "neutral_site": false,
-"status": "STATUS_SCHEDULED",
+"status": "STATUS_FINAL",
 "home_espn_team_id": "11",
 "home_espn_abbr": "IND",
 "home_name": "Indianapolis Colts",
@@ -150597,14 +150597,14 @@
 "shield_game_id": "ac7f7ddf-4feb-11f1-abca-2c54536568a9",
 "home_nflverse": "IND",
 "away_nflverse": "CIN",
-"match": "date"
+"match": "time"
 },
 {
 "espn_event_id": 401873146,
 "season": 2026,
 "season_type": 2,
 "week": 16,
-"kickoff_utc": "2026-12-27T05:00Z",
+"kickoff_utc": "2026-12-27T18:00Z",
 "neutral_site": false,
 "status": "STATUS_SCHEDULED",
 "home_espn_team_id": "1",
@@ -150617,16 +150617,16 @@
 "shield_game_id": "ac7f7b15-4feb-11f1-abca-2c54536568a9",
 "home_nflverse": "ATL",
 "away_nflverse": "TB",
-"match": "date"
+"match": "time"
 },
 {
 "espn_event_id": 401873147,
 "season": 2026,
 "season_type": 2,
 "week": 16,
-"kickoff_utc": "2026-12-27T05:00Z",
+"kickoff_utc": "2026-12-27T01:00Z",
 "neutral_site": false,
-"status": "STATUS_SCHEDULED",
+"status": "STATUS_FINAL",
 "home_espn_team_id": "16",
 "home_espn_abbr": "MIN",
 "home_name": "Minnesota Vikings",
@@ -150637,7 +150637,7 @@
 "shield_game_id": "ac9e2a00-4feb-11f1-abca-2c54536568a9",
 "home_nflverse": "MIN",
 "away_nflverse": "WAS",
-"match": "date"
+"match": "time"
 },
 {
 "espn_event_id": 401873148,
