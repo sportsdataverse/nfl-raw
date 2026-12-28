@@ -17,11 +17,13 @@
   "broadcastInfo": {
     "homeNetworkChannels": [
       "NBC",
-      "UNIVERSO"
+      "UNIVERSO",
+      "PEACOCK"
     ],
     "awayNetworkChannels": [
       "NBC",
-      "UNIVERSO"
+      "UNIVERSO",
+      "PEACOCK"
     ],
     "internationalWatchOptions": [],
     "streamingNetworks": [
@@ -38,6 +40,20 @@
           "UNIVERSO"
         ],
         "streamType": "es-alt-1"
+      },
+      {
+        "hostNetwork": "PEACOCK",
+        "networks": [
+          "PEACOCK"
+        ],
+        "streamType": "en-alt-1"
+      },
+      {
+        "hostNetwork": "PEACOCKSPANISH",
+        "networks": [
+          "PEACOCKSPANISH"
+        ],
+        "streamType": "es-alt-2"
       }
     ],
     "territory": "NATIONAL",
@@ -124,7 +140,7 @@
     }
   ],
   "extensions": [],
-  "version": 11,
+  "version": 12,
   "summary": null,
   "driveChart": null,
   "replays": null,

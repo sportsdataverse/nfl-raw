@@ -17,13 +17,11 @@
   "broadcastInfo": {
     "homeNetworkChannels": [
       "ESPN",
-      "ABC",
       "ESPN2",
       "ESPN DEPORTES"
     ],
     "awayNetworkChannels": [
       "ESPN",
-      "ABC",
       "ESPN2",
       "ESPN DEPORTES"
     ],
@@ -32,8 +30,7 @@
       {
         "hostNetwork": "ESPN",
         "networks": [
-          "ESPN",
-          "ABC"
+          "ESPN"
         ],
         "streamType": "en-pri"
       },
@@ -50,6 +47,11 @@
           "ESPN2"
         ],
         "streamType": "en-alt-1"
+      },
+      {
+        "hostNetwork": "",
+        "networks": [],
+        "streamType": "en-alt-2"
       }
     ],
     "territory": "NATIONAL",
@@ -130,7 +132,7 @@
     }
   ],
   "extensions": [],
-  "version": 8,
+  "version": 9,
   "summary": null,
   "driveChart": null,
   "replays": null,

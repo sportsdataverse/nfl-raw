@@ -29,13 +29,6 @@
           "PEACOCK"
         ],
         "streamType": "en-pri"
-      },
-      {
-        "hostNetwork": "PEACOCKSPANISH",
-        "networks": [
-          "PEACOCKSPANISH"
-        ],
-        "streamType": "es-alt-1"
       }
     ],
     "territory": "NATIONAL",
@@ -122,7 +115,7 @@
     }
   ],
   "extensions": [],
-  "version": 11,
+  "version": 15,
   "summary": null,
   "driveChart": null,
   "replays": null,
