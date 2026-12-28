@@ -333198,7 +333198,7 @@
 "yahoo_team_id": "nfl.t.23",
 "yahoo_player_id": "nfl.p.40203",
 "yahoo_player_name": "KJ Henry",
-"yahoo_jersey": "57",
+"yahoo_jersey": null,
 "match_method": "exact_name",
 "match_confidence": 1.0
 },
@@ -338905,7 +338905,7 @@
 "yahoo_team_id": "nfl.t.33",
 "yahoo_player_id": "nfl.p.42417",
 "yahoo_player_name": "Gage Larvadain",
-"yahoo_jersey": "82",
+"yahoo_jersey": null,
 "match_method": "exact_name",
 "match_confidence": 1.0
 },
@@ -339048,7 +339048,7 @@
 "yahoo_team_id": "nfl.t.33",
 "yahoo_player_id": "nfl.p.32797",
 "yahoo_player_name": "K'Von Wallace",
-"yahoo_jersey": "25",
+"yahoo_jersey": null,
 "match_method": "exact_name",
 "match_confidence": 1.0
 },
