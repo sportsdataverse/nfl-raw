@@ -106,7 +106,7 @@
   "version": 7,
   "summary": {
     "gameId": "ac9e3acb-4feb-11f1-abca-2c54536568a9",
-    "offset": 497,
+    "offset": 499,
     "attendance": 56225,
     "clock": "00:15",
     "distance": 11,
@@ -154,7 +154,7 @@
   },
   "driveChart": {
     "gameId": "ac9e3acb-4feb-11f1-abca-2c54536568a9",
-    "offset": 497,
+    "offset": 499,
     "drives": [
       {
         "sequence": 1,
@@ -4287,8 +4287,8 @@
         "nextPlayIsGoalToGo": false,
         "prePlayByPlay": "MIA  2-6  LAC 19",
         "playDeleted": false,
-        "playDescription": "(10:34) Direct snap to O.Gordon.  O.Gordon left end for 19 yards, TOUCHDOWN.",
-        "playDescriptionWithJerseyNumbers": "(10:34) Direct snap to 0-O.Gordon.  0-O.Gordon left end for 19 yards, TOUCHDOWN.",
+        "playDescription": "(10:34) (Shotgun) Direct snap to O.Gordon.  O.Gordon left end for 19 yards, TOUCHDOWN.",
+        "playDescriptionWithJerseyNumbers": "(10:34) (Shotgun) Direct snap to 0-O.Gordon.  0-O.Gordon left end for 19 yards, TOUCHDOWN.",
         "playEndTime": "2026-12-27T18:49:33.810Z",
         "playIsEndOfQuarter": false,
         "playIsGoalToGo": false,

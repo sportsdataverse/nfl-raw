@@ -100,7 +100,7 @@
   "version": 7,
   "summary": {
     "gameId": "ac9e36ff-4feb-11f1-abca-2c54536568a9",
-    "offset": 728,
+    "offset": 730,
     "attendance": 68174,
     "clock": "00:06",
     "distance": 10,
@@ -148,7 +148,7 @@
   },
   "driveChart": {
     "gameId": "ac9e36ff-4feb-11f1-abca-2c54536568a9",
-    "offset": 728,
+    "offset": 730,
     "drives": [
       {
         "sequence": 1,
@@ -15024,16 +15024,16 @@
         "playId": 4787,
         "clockTime": "03:31",
         "down": 2,
-        "driveNetYards": 40,
-        "drivePlayCount": 6,
+        "driveNetYards": 54,
+        "drivePlayCount": 12,
         "driveSequence": 29,
-        "driveTimeOfPossession": "2:02",
+        "driveTimeOfPossession": "4:44",
         "nextPlayType": "PLAY_FROM_SCRIMMAGE",
         "nextPlayIsGoalToGo": false,
         "prePlayByPlay": "BAL  2-5  BAL 43",
         "playDeleted": false,
-        "playDescription": "(3:31) J.Brissett pass incomplete short left to Z.Flowers.",
-        "playDescriptionWithJerseyNumbers": "(3:31) 11-J.Brissett pass incomplete short left to 4-Z.Flowers.",
+        "playDescription": "(3:31) J.Brissett pass incomplete short left to Z.Flowers (D.Ward).",
+        "playDescriptionWithJerseyNumbers": "(3:31) 11-J.Brissett pass incomplete short left to 4-Z.Flowers (21-D.Ward).",
         "playEndTime": "2026-12-27T21:22:12.003Z",
         "playIsEndOfQuarter": false,
         "playIsGoalToGo": false,
@@ -15070,7 +15070,17 @@
             "yards": null
           },
           {
-            "playStatId": "10330060-4104-7870-1120-003589c19cd9",
+            "playStatId": "10330060-4104-7870-0850-003dcbfab759",
+            "gsisPlayerId": "00-0034856",
+            "gsisPlayerName": "D.Ward",
+            "gsisPlayerJerseyNumber": "21",
+            "personId": "32005741-5214-6753-6b71-7e5e98188e98",
+            "statType": 85,
+            "teamId": "10401050-5e38-b907-1be1-55b91b19c057",
+            "yards": null
+          },
+          {
+            "playStatId": "10330060-4104-7870-1120-004a791d955a",
             "gsisPlayerId": "00-0033119",
             "gsisPlayerName": "J.Brissett",
             "gsisPlayerJerseyNumber": "11",

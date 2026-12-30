@@ -139,7 +139,7 @@
   "version": 12,
   "summary": {
     "gameId": "ac7f6aff-4feb-11f1-abca-2c54536568a9",
-    "offset": 501,
+    "offset": 503,
     "attendance": 73418,
     "clock": "00:00",
     "distance": 10,
@@ -187,7 +187,7 @@
   },
   "driveChart": {
     "gameId": "ac7f6aff-4feb-11f1-abca-2c54536568a9",
-    "offset": 501,
+    "offset": 503,
     "drives": [
       {
         "sequence": 1,
@@ -4097,17 +4097,17 @@
         "playId": 1142,
         "clockTime": "12:55",
         "down": 2,
-        "driveNetYards": 12,
-        "drivePlayCount": 3,
+        "driveNetYards": 66,
+        "drivePlayCount": 10,
         "driveSequence": 7,
-        "driveTimeOfPossession": "1:04",
+        "driveTimeOfPossession": "4:37",
         "nextPlayType": "PLAY_FROM_SCRIMMAGE",
         "nextPlayIsGoalToGo": false,
         "prePlayByPlay": "KC  2-1  KC 43",
         "playDeleted": false,
-        "playDescription": "(12:55) H.Nourzad reported in as eligible.  K.Walker up the middle to KC 46 for 3 yards (L.Taylor).",
-        "playDescriptionWithJerseyNumbers": "(12:55) 64-H.Nourzad reported in as eligible.  9-K.Walker up the middle to KC 46 for 3 yards (93-L.Taylor).",
-        "playEndTime": "2026-12-22T01:58:14.597Z",
+        "playDescription": "(12:55) H.Nourzad reported in as eligible.  K.Walker up the middle to KC 46 for 3 yards (L.Taylor; J.Farmer).",
+        "playDescriptionWithJerseyNumbers": "(12:55) 64-H.Nourzad reported in as eligible.  9-K.Walker up the middle to KC 46 for 3 yards (93-L.Taylor; 92-J.Farmer).",
+        "playEndTime": "2026-12-22T01:58:13.467Z",
         "playIsEndOfQuarter": false,
         "playIsGoalToGo": false,
         "playScored": false,
@@ -4143,12 +4143,22 @@
             "yards": 3
           },
           {
-            "playStatId": "10330060-4011-1420-0790-00386b3d0049",
+            "playStatId": "10330060-4011-1420-0820-0036f3217995",
             "gsisPlayerId": "00-0039289",
             "gsisPlayerName": "L.Taylor",
             "gsisPlayerJerseyNumber": "93",
             "personId": "32005441-5981-2807-528e-f58dc131f529",
-            "statType": 79,
+            "statType": 82,
+            "teamId": "10403200-69ab-9ea6-5af5-e240fbc08bea",
+            "yards": null
+          },
+          {
+            "playStatId": "10330060-4011-1420-0820-0047ffcb594d",
+            "gsisPlayerId": "00-0040171",
+            "gsisPlayerName": "J.Farmer",
+            "gsisPlayerJerseyNumber": "92",
+            "personId": "32004641-5231-4612-24e8-c24e08c8e0c0",
+            "statType": 82,
             "teamId": "10403200-69ab-9ea6-5af5-e240fbc08bea",
             "yards": null
           }
