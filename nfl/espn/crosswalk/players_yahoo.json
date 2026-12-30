@@ -330215,6 +330215,19 @@
 {
 "season": 2026,
 "espn_team_id": "19",
+"espn_athlete_id": "4429281",
+"espn_full_name": "Korie Black",
+"espn_jersey": "38",
+"yahoo_team_id": "nfl.t.19",
+"yahoo_player_id": "nfl.p.42031",
+"yahoo_player_name": "Korie Black",
+"yahoo_jersey": "23",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "19",
 "espn_athlete_id": "4682648",
 "espn_full_name": "Malachi Fields",
 "espn_jersey": "O",

@@ -207092,6 +207092,19 @@
 {
 "season": 2026,
 "espn_team_id": "19",
+"espn_athlete_id": "4429281",
+"espn_full_name": "Korie Black",
+"espn_jersey": "38",
+"fox_team_id": "16",
+"fox_player_id": "328794",
+"fox_player_name": "Korie Black",
+"fox_jersey": null,
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "19",
 "espn_athlete_id": "4682648",
 "espn_full_name": "Malachi Fields",
 "espn_jersey": "O",
