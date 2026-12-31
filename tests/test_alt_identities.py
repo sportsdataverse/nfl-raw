@@ -5,6 +5,7 @@ from pathlib import Path
 
 import polars as pl
 from sportsdataverse._crosswalk_alt import PLAYERS_SCHEMA
+
 from python.nfl_espn_03_alt_players import resolve_namesakes
 
 
