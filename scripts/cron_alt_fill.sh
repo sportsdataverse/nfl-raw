@@ -4,7 +4,7 @@
 # (python/nfl_espn_03_alt_players.py, offline; it refuses to shrink a season), then
 # commit + push only what changed.
 #
-#   bash scripts/cron_alt_fill.sh -s YYYY [-e YYYY] [-n]    # -n = build, compare, restore the files; no lock, no commit
+#   bash scripts/cron_alt_fill.sh -s YYYY [-e YYYY] [-n]    # -n = build and compare in temporary storage; no lock, no commit
 #
 # Runs on this repo's own .venv, which `uv run --frozen` first brings to uv.lock.
 # A provider without a parsed season is skipped by the builder.
@@ -20,10 +20,11 @@ END=${END:-$START}
 fail() { echo "::error ::$*"; echo "EXIT=1"; exit 1; }
 
 XW=nfl/espn/crosswalk
-if [ "$DRY" = 1 ]; then   # keep the current files aside and put them back after the build
-  keep=$(mktemp -d); cp -p "$XW"/players_*.json "$keep"/ 2>/dev/null
-  # On EVERY exit, a failed provider build included: fail() exits before the end of the script.
-  trap 'rm -f "$XW"/players_*.json; cp -p "$keep"/players_*.json "$XW"/ 2>/dev/null; rm -rf "$keep"' EXIT
+out=$XW
+if [ "$DRY" = 1 ]; then
+  out=$(mktemp -d) || fail "cannot create dry run directory"
+  trap 'rm -rf -- "$out"' EXIT
+  cp -p "$XW"/players_*.json "$out"/ || fail "cannot seed dry run"
 else
   # The git_pull sweep would autostash our outputs; 9>&- keeps git helpers off the lock.
   exec 9>/tmp/git_pull_sdv.lock
@@ -39,18 +40,18 @@ fi
 paths=()
 for provider in cbs fox yahoo; do
   PYTHONUNBUFFERED=1 PYTHONIOENCODING=utf-8 uv run --frozen --quiet python \
-    python/nfl_espn_03_alt_players.py --provider "$provider" -s "$START" -e "$END" 9>&- \
+    python/nfl_espn_03_alt_players.py --output-dir "$out" --provider "$provider" -s "$START" -e "$END" 9>&- \
     || fail "$provider players $START-$END failed"
-  f=$XW/players_$provider.json
+  f=$out/players_$provider.json
   [ -f "$f" ] || continue
   if [ "$DRY" = 1 ]; then
-    cmp -s "$f" "$keep/${f##*/}" && echo "$provider: unchanged" || echo "$provider: WOULD CHANGE"
+    cmp -s "$f" "$XW/${f##*/}" && echo "$provider: unchanged" || echo "$provider: WOULD CHANGE"
     continue
   fi
   { ! git diff --quiet -- "$f" || [ -z "$(git ls-files -- "$f")" ]; } && paths+=("$f")
 done
 if [ "$DRY" = 1 ]; then
-  echo "dry run: files restored (EXIT trap), no commit"; echo "EXIT=0"; exit 0
+  echo "dry run: temporary output only, no commit"; echo "EXIT=0"; exit 0
 fi
 [ ${#paths[@]} -gt 0 ] || { echo "players crosswalks unchanged"; echo "EXIT=0"; exit 0; }
 git diff --stat -- "${paths[@]}"

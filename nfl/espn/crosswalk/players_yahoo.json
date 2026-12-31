@@ -206099,7 +206099,7 @@
 "yahoo_player_name": "Michael Carter",
 "yahoo_jersey": "35",
 "match_method": "exact_name",
-"match_confidence": 0.6429
+"match_confidence": 1.0
 },
 {
 "season": 2021,
@@ -206112,7 +206112,7 @@
 "yahoo_player_name": "Michael Carter II",
 "yahoo_jersey": "35",
 "match_method": "exact_name",
-"match_confidence": 0.6429
+"match_confidence": 1.0
 },
 {
 "season": 2021,
@@ -232537,11 +232537,11 @@
 "espn_full_name": "Michael Carter",
 "espn_jersey": "32",
 "yahoo_team_id": "nfl.t.20",
-"yahoo_player_id": "nfl.p.33542",
-"yahoo_player_name": "Michael Carter II",
+"yahoo_player_id": "nfl.p.33495",
+"yahoo_player_name": "Michael Carter",
 "yahoo_jersey": "35",
 "match_method": "exact_name",
-"match_confidence": 0.6875
+"match_confidence": 1.0
 },
 {
 "season": 2022,
@@ -232550,11 +232550,11 @@
 "espn_full_name": "Michael Carter II",
 "espn_jersey": "30",
 "yahoo_team_id": "nfl.t.20",
-"yahoo_player_id": "nfl.p.33495",
-"yahoo_player_name": "Michael Carter",
+"yahoo_player_id": "nfl.p.33542",
+"yahoo_player_name": "Michael Carter II",
 "yahoo_jersey": "35",
 "match_method": "exact_name",
-"match_confidence": 0.6471
+"match_confidence": 1.0
 },
 {
 "season": 2022,
@@ -256821,11 +256821,11 @@
 "espn_full_name": "Michael Carter",
 "espn_jersey": "32",
 "yahoo_team_id": "nfl.t.20",
-"yahoo_player_id": "nfl.p.33542",
-"yahoo_player_name": "Michael Carter II",
+"yahoo_player_id": "nfl.p.33495",
+"yahoo_player_name": "Michael Carter",
 "yahoo_jersey": "35",
 "match_method": "exact_name",
-"match_confidence": 0.6667
+"match_confidence": 1.0
 },
 {
 "season": 2023,
@@ -256838,7 +256838,7 @@
 "yahoo_player_name": "Michael Carter II",
 "yahoo_jersey": "35",
 "match_method": "exact_name",
-"match_confidence": 0.6
+"match_confidence": 1.0
 },
 {
 "season": 2023,
