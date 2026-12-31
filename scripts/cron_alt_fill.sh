@@ -9,7 +9,7 @@
 # Runs on this repo's own .venv, which `uv run --frozen` first brings to uv.lock.
 # A provider without a parsed season is skipped by the builder.
 set -uo pipefail
-cd "$(dirname "$0")/.."
+cd "$(dirname "$0")/.." || exit 1
 echo "=== cron_alt_fill $(date -u +%FT%TZ)"
 START="" END="" DRY=0
 while getopts s:e:n flag; do
@@ -17,6 +17,8 @@ while getopts s:e:n flag; do
 done
 [ -n "$START" ] || { echo "usage: $0 -s YYYY [-e YYYY] [-n]" >&2; exit 2; }
 END=${END:-$START}
+[[ "$START" =~ ^[0-9]{4}$ && "$END" =~ ^[0-9]{4}$ ]] || exit 2
+(( 10#$END >= 10#$START )) || exit 2
 fail() { echo "::error ::$*"; echo "EXIT=1"; exit 1; }
 
 XW=nfl/espn/crosswalk
@@ -58,7 +60,7 @@ git diff --stat -- "${paths[@]}"
 
 git add -- "${paths[@]}"
 git commit -q -m "NFL ESPN crosswalk: alt players (Start: $START End: $END)" 9>&- || fail "commit failed"
-for attempt in 1 2 3; do
+for _ in 1 2 3; do
   git push -q origin HEAD:main 9>&- && { echo "pushed NFL alt players $START-$END"; echo "EXIT=0"; exit 0; }
   git pull -q --rebase --autostash origin main 9>&- || fail "cannot rebase onto origin/main"
 done
