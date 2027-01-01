@@ -318788,6 +318788,19 @@
 {
 "season": 2026,
 "espn_team_id": "4",
+"espn_athlete_id": "2576702",
+"espn_full_name": "Bud Dupree",
+"espn_jersey": "48",
+"yahoo_team_id": "nfl.t.4",
+"yahoo_player_id": "nfl.p.28410",
+"yahoo_player_name": "Bud Dupree",
+"yahoo_jersey": "48",
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "4",
 "espn_athlete_id": "4700712",
 "espn_full_name": "Cam Grandy",
 "espn_jersey": "85",
@@ -339113,7 +339126,7 @@
 "yahoo_team_id": "nfl.t.33",
 "yahoo_player_id": "nfl.p.42417",
 "yahoo_player_name": "Gage Larvadain",
-"yahoo_jersey": null,
+"yahoo_jersey": "82",
 "match_method": "exact_name",
 "match_confidence": 1.0
 },

@@ -195795,6 +195795,19 @@
 {
 "season": 2026,
 "espn_team_id": "4",
+"espn_athlete_id": "2576702",
+"espn_full_name": "Bud Dupree",
+"espn_jersey": "48",
+"fox_team_id": "6",
+"fox_player_id": "11391",
+"fox_player_name": "Bud Dupree",
+"fox_jersey": null,
+"match_method": "exact_name",
+"match_confidence": 1.0
+},
+{
+"season": 2026,
+"espn_team_id": "4",
 "espn_athlete_id": "4700712",
 "espn_full_name": "Cam Grandy",
 "espn_jersey": "85",
