@@ -50416,9 +50416,9 @@
 {
 "season": 2015,
 "espn_team_id": "6",
-"espn_athlete_id": "3895806",
+"espn_athlete_id": "3040479",
 "espn_full_name": "Randy Gregory",
-"espn_jersey": null,
+"espn_jersey": "94",
 "yahoo_team_id": "nfl.t.6",
 "yahoo_player_id": "nfl.p.28448",
 "yahoo_player_name": "Randy Gregory",
@@ -50429,9 +50429,9 @@
 {
 "season": 2015,
 "espn_team_id": "6",
-"espn_athlete_id": "3040479",
+"espn_athlete_id": "3895806",
 "espn_full_name": "Randy Gregory",
-"espn_jersey": "94",
+"espn_jersey": null,
 "yahoo_team_id": "nfl.t.6",
 "yahoo_player_id": "nfl.p.28448",
 "yahoo_player_name": "Randy Gregory",
