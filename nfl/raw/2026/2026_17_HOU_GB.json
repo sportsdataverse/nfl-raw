@@ -47,11 +47,6 @@
           "ESPN2"
         ],
         "streamType": "en-alt-1"
-      },
-      {
-        "hostNetwork": "",
-        "networks": [],
-        "streamType": "en-alt-2"
       }
     ],
     "territory": "NATIONAL",
@@ -132,7 +127,7 @@
     }
   ],
   "extensions": [],
-  "version": 9,
+  "version": 10,
   "summary": null,
   "driveChart": null,
   "replays": null,
